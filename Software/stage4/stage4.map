@@ -1,0 +1,1747 @@
+Archive member included because of file (symbol)
+
+c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/mno-hw-mul\libgcc.a(_muldi3.o)
+                              obj/default/src/common/perf.o (__muldi3)
+c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/mno-hw-mul\libgcc.a(_udivdi3.o)
+                              obj/default/src/common/perf.o (__udivdi3)
+c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/mno-hw-mul\libgcc.a(lib2-divmod.o)
+                              obj/default/src/src/main.o (__udivsi3)
+c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/mno-hw-mul\libgcc.a(lib2-mul.o)
+                              obj/default/src/src/main.o (__mulsi3)
+c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/mno-hw-mul\libgcc.a(_clz.o)
+                              c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/mno-hw-mul\libgcc.a(_udivdi3.o) (__clz_tab)
+../stage4_bsp/\libhal_bsp.a(alt_load.o)
+                              ../stage4_bsp//obj/HAL/src/crt0.o (alt_load)
+../stage4_bsp/\libhal_bsp.a(alt_main.o)
+                              ../stage4_bsp//obj/HAL/src/crt0.o (alt_main)
+../stage4_bsp/\libhal_bsp.a(alt_putstr.o)
+                              obj/default/src/src/main.o (alt_putstr)
+../stage4_bsp/\libhal_bsp.a(alt_tick.o)
+                              obj/default/src/common/perf.o (_alt_tick_rate)
+../stage4_bsp/\libhal_bsp.a(alt_sys_init.o)
+                              ../stage4_bsp/\libhal_bsp.a(alt_main.o) (alt_irq_init)
+../stage4_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_fd.o)
+                              ../stage4_bsp/\libhal_bsp.a(alt_sys_init.o) (altera_avalon_jtag_uart_read_fd)
+../stage4_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_init.o)
+                              ../stage4_bsp/\libhal_bsp.a(alt_sys_init.o) (altera_avalon_jtag_uart_init)
+../stage4_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_ioctl.o)
+                              ../stage4_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_fd.o) (altera_avalon_jtag_uart_ioctl)
+../stage4_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_read.o)
+                              ../stage4_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_fd.o) (altera_avalon_jtag_uart_read)
+../stage4_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_write.o)
+                              ../stage4_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_fd.o) (altera_avalon_jtag_uart_write)
+../stage4_bsp/\libhal_bsp.a(altera_avalon_timer_sc.o)
+                              ../stage4_bsp/\libhal_bsp.a(alt_sys_init.o) (alt_avalon_timer_sc_init)
+../stage4_bsp/\libhal_bsp.a(alt_alarm_start.o)
+                              ../stage4_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_init.o) (alt_alarm_start)
+../stage4_bsp/\libhal_bsp.a(alt_close.o)
+                              ../stage4_bsp/\libhal_bsp.a(alt_main.o) (close)
+../stage4_bsp/\libhal_bsp.a(alt_dcache_flush_all.o)
+                              ../stage4_bsp/\libhal_bsp.a(alt_load.o) (alt_dcache_flush_all)
+../stage4_bsp/\libhal_bsp.a(alt_dev.o)
+                              ../stage4_bsp/\libhal_bsp.a(alt_sys_init.o) (alt_dev_list)
+../stage4_bsp/\libhal_bsp.a(alt_dev_llist_insert.o)
+                              ../stage4_bsp/\libhal_bsp.a(alt_sys_init.o) (alt_dev_llist_insert)
+../stage4_bsp/\libhal_bsp.a(alt_do_ctors.o)
+                              ../stage4_bsp/\libhal_bsp.a(alt_main.o) (_do_ctors)
+../stage4_bsp/\libhal_bsp.a(alt_do_dtors.o)
+                              ../stage4_bsp/\libhal_bsp.a(alt_main.o) (_do_dtors)
+../stage4_bsp/\libhal_bsp.a(alt_errno.o)
+                              ../stage4_bsp/\libhal_bsp.a(alt_close.o) (alt_errno)
+../stage4_bsp/\libhal_bsp.a(alt_icache_flush_all.o)
+                              ../stage4_bsp/\libhal_bsp.a(alt_load.o) (alt_icache_flush_all)
+../stage4_bsp/\libhal_bsp.a(alt_iic.o)
+                              ../stage4_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_init.o) (alt_ic_isr_register)
+../stage4_bsp/\libhal_bsp.a(alt_iic_isr_register.o)
+                              ../stage4_bsp/\libhal_bsp.a(alt_iic.o) (alt_iic_isr_register)
+../stage4_bsp/\libhal_bsp.a(alt_io_redirect.o)
+                              ../stage4_bsp/\libhal_bsp.a(alt_main.o) (alt_io_redirect)
+../stage4_bsp/\libhal_bsp.a(alt_irq_entry.o)
+                              ../stage4_bsp/\libhal_bsp.a(alt_iic_isr_register.o) (alt_irq_entry)
+../stage4_bsp/\libhal_bsp.a(alt_irq_handler.o)
+                              ../stage4_bsp/\libhal_bsp.a(alt_iic_isr_register.o) (alt_irq)
+../stage4_bsp/\libhal_bsp.a(alt_irq_vars.o)
+                              ../stage4_bsp/\libhal_bsp.a(alt_iic.o) (alt_irq_active)
+../stage4_bsp/\libhal_bsp.a(alt_open.o)
+                              ../stage4_bsp/\libhal_bsp.a(alt_io_redirect.o) (open)
+../stage4_bsp/\libhal_bsp.a(alt_release_fd.o)
+                              ../stage4_bsp/\libhal_bsp.a(alt_close.o) (alt_release_fd)
+../stage4_bsp/\libhal_bsp.a(altera_nios2_qsys_irq.o)
+                              ../stage4_bsp/\libhal_bsp.a(alt_sys_init.o) (altera_nios2_qsys_irq_init)
+../stage4_bsp/\libhal_bsp.a(alt_exception_entry.o)
+                              ../stage4_bsp/\libhal_bsp.a(alt_irq_entry.o) (alt_exception)
+../stage4_bsp/\libhal_bsp.a(alt_find_dev.o)
+                              ../stage4_bsp/\libhal_bsp.a(alt_open.o) (alt_find_dev)
+../stage4_bsp/\libhal_bsp.a(alt_find_file.o)
+                              ../stage4_bsp/\libhal_bsp.a(alt_open.o) (alt_find_file)
+../stage4_bsp/\libhal_bsp.a(alt_get_fd.o)
+                              ../stage4_bsp/\libhal_bsp.a(alt_open.o) (alt_get_fd)
+c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-atexit.o)
+                              ../stage4_bsp/\libhal_bsp.a(alt_main.o) (atexit)
+c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-exit.o)
+                              ../stage4_bsp/\libhal_bsp.a(alt_main.o) (exit)
+c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fputs.o)
+                              ../stage4_bsp/\libhal_bsp.a(alt_putstr.o) (fputs)
+c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fvwrite.o)
+                              c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fputs.o) (__sfvwrite_r)
+c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-impure.o)
+                              c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-exit.o) (_global_impure_ptr)
+c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-int_errno.o)
+                              ../stage4_bsp/\libhal_bsp.a(alt_close.o) (errno)
+c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-mallocr.o)
+                              c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fvwrite.o) (_malloc_r)
+c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-memchr.o)
+                              c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fvwrite.o) (memchr)
+c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-memcmp.o)
+                              ../stage4_bsp/\libhal_bsp.a(alt_find_dev.o) (memcmp)
+c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-memcpy.o)
+                              ../stage4_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_read.o) (memcpy)
+c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-memmove.o)
+                              c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fvwrite.o) (memmove)
+c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-reallocr.o)
+                              c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fvwrite.o) (_realloc_r)
+c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-sbrkr.o)
+                              c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-mallocr.o) (_sbrk_r)
+c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-strlen.o)
+                              ../stage4_bsp/\libhal_bsp.a(alt_find_dev.o) (strlen)
+c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-wsetup.o)
+                              c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fvwrite.o) (__swsetup_r)
+c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-__atexit.o)
+                              c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-atexit.o) (__register_exitproc)
+c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-__call_atexit.o)
+                              c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-exit.o) (__call_exitprocs)
+c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fflush.o)
+                              c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fvwrite.o) (_fflush_r)
+c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-findfp.o)
+                              c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fputs.o) (__sinit)
+c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-freer.o)
+                              c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fvwrite.o) (_free_r)
+c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fwalk.o)
+                              c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-findfp.o) (_fwalk)
+c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-makebuf.o)
+                              c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-wsetup.o) (__smakebuf_r)
+c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-memset.o)
+                              c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-findfp.o) (memset)
+c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-stdio.o)
+                              c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-findfp.o) (__sread)
+c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-writer.o)
+                              c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-stdio.o) (_write_r)
+c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-closer.o)
+                              c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-stdio.o) (_close_r)
+c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fclose.o)
+                              c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-findfp.o) (fclose)
+c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fstatr.o)
+                              c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-makebuf.o) (_fstat_r)
+c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-isattyr.o)
+                              c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-makebuf.o) (_isatty_r)
+c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-lseekr.o)
+                              c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-stdio.o) (_lseek_r)
+c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-readr.o)
+                              c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-stdio.o) (_read_r)
+../stage4_bsp/\libhal_bsp.a(alt_exit.o)
+                              c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-exit.o) (_exit)
+../stage4_bsp/\libhal_bsp.a(alt_fstat.o)
+                              c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fstatr.o) (fstat)
+../stage4_bsp/\libhal_bsp.a(alt_isatty.o)
+                              c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-isattyr.o) (isatty)
+../stage4_bsp/\libhal_bsp.a(alt_lseek.o)
+                              c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-lseekr.o) (lseek)
+../stage4_bsp/\libhal_bsp.a(alt_malloc_lock.o)
+                              c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-mallocr.o) (__malloc_lock)
+../stage4_bsp/\libhal_bsp.a(alt_read.o)
+                              c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-readr.o) (read)
+../stage4_bsp/\libhal_bsp.a(alt_sbrk.o)
+                              c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-sbrkr.o) (sbrk)
+../stage4_bsp/\libhal_bsp.a(alt_write.o)
+                              c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-writer.o) (write)
+
+Allocating common symbols
+Common symbol       size              file
+
+alt_irq             0x100             ../stage4_bsp/\libhal_bsp.a(alt_irq_handler.o)
+errno               0x4               c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-int_errno.o)
+Temp                0x80              obj/default/src/src/main.o
+Lqt                 0x40              obj/default/src/src/main.o
+ILqt                0x80              obj/default/src/src/main.o
+_atexit0            0x190             c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-atexit.o)
+Cqt                 0x40              obj/default/src/src/main.o
+ICqt                0x80              obj/default/src/src/main.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+sdram_controller 0x03800000         0x00800000
+reset            0x08010000         0x00000020
+onchi_mem_4      0x08010020         0x0000d3e0
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD ../stage4_bsp//obj/HAL/src/crt0.o
+LOAD obj/default/src/common/fifo_driver/fifo_avalon.o
+LOAD obj/default/src/common/fifo_map.o
+LOAD obj/default/src/common/perf.o
+LOAD obj/default/src/common/stage_debug.o
+LOAD obj/default/src/src/main.o
+LOAD c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libstdc++.a
+LOAD c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libm.a
+LOAD c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/mno-hw-mul\libgcc.a
+START GROUP
+LOAD c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a
+LOAD c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/mno-hw-mul\libgcc.a
+LOAD ../stage4_bsp/\libhal_bsp.a
+END GROUP
+LOAD c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/mno-hw-mul\libgcc.a
+                0x00000000                __alt_mem_sdram_controller = 0x0
+                0x08010000                __alt_mem_onchi_mem_4 = 0x8010000
+
+.entry          0x08010000       0x20
+ *(.entry)
+ .entry         0x08010000       0x20 ../stage4_bsp//obj/HAL/src/crt0.o
+                0x08010000                __reset
+
+.exceptions     0x08010020      0x198
+                0x08010020                PROVIDE (__ram_exceptions_start, ABSOLUTE (.))
+                0x08010020                . = ALIGN (0x20)
+ *(.irq)
+ *(.exceptions.entry.label)
+ .exceptions.entry.label
+                0x08010020        0x0 ../stage4_bsp/\libhal_bsp.a(alt_irq_entry.o)
+                0x08010020                alt_irq_entry
+ .exceptions.entry.label
+                0x08010020        0x0 ../stage4_bsp/\libhal_bsp.a(alt_exception_entry.o)
+                0x08010020                alt_exception
+ *(.exceptions.entry.user)
+ *(.exceptions.entry.ecc_fatal)
+ *(.exceptions.entry)
+ .exceptions.entry
+                0x08010020       0x54 ../stage4_bsp/\libhal_bsp.a(alt_exception_entry.o)
+ *(.exceptions.irqtest.user)
+ *(.exceptions.irqtest)
+ .exceptions.irqtest
+                0x08010074       0x10 ../stage4_bsp/\libhal_bsp.a(alt_irq_entry.o)
+ *(.exceptions.irqhandler.user)
+ *(.exceptions.irqhandler)
+ .exceptions.irqhandler
+                0x08010084        0x4 ../stage4_bsp/\libhal_bsp.a(alt_irq_entry.o)
+ *(.exceptions.irqreturn.user)
+ *(.exceptions.irqreturn)
+ .exceptions.irqreturn
+                0x08010088        0x4 ../stage4_bsp/\libhal_bsp.a(alt_irq_entry.o)
+ *(.exceptions.notirq.label)
+ .exceptions.notirq.label
+                0x0801008c        0x0 ../stage4_bsp/\libhal_bsp.a(alt_irq_entry.o)
+ *(.exceptions.notirq.user)
+ *(.exceptions.notirq)
+ .exceptions.notirq
+                0x0801008c        0x8 ../stage4_bsp/\libhal_bsp.a(alt_exception_entry.o)
+ *(.exceptions.soft.user)
+ *(.exceptions.soft)
+ *(.exceptions.unknown.user)
+ *(.exceptions.unknown)
+ .exceptions.unknown
+                0x08010094        0x4 ../stage4_bsp/\libhal_bsp.a(alt_exception_entry.o)
+ *(.exceptions.exit.label)
+ .exceptions.exit.label
+                0x08010098        0x0 ../stage4_bsp/\libhal_bsp.a(alt_irq_entry.o)
+ .exceptions.exit.label
+                0x08010098        0x0 ../stage4_bsp/\libhal_bsp.a(alt_exception_entry.o)
+ *(.exceptions.exit.user)
+ *(.exceptions.exit)
+ .exceptions.exit
+                0x08010098       0x54 ../stage4_bsp/\libhal_bsp.a(alt_exception_entry.o)
+ *(.exceptions)
+ .exceptions    0x080100ec       0xcc ../stage4_bsp/\libhal_bsp.a(alt_irq_handler.o)
+                0x080100ec                alt_irq_handler
+                0x080101b8                PROVIDE (__ram_exceptions_end, ABSOLUTE (.))
+                0x08010020                PROVIDE (__flash_exceptions_start, LOADADDR (.exceptions))
+
+.text           0x080101b8     0x6d44
+                0x080101b8                PROVIDE (stext, ABSOLUTE (.))
+ *(.interp)
+ *(.hash)
+ *(.dynsym)
+ *(.dynstr)
+ *(.gnu.version)
+ *(.gnu.version_d)
+ *(.gnu.version_r)
+ *(.rel.init)
+ *(.rela.init)
+ *(.rel.text .rel.text.* .rel.gnu.linkonce.t.*)
+ *(.rela.text .rela.text.* .rela.gnu.linkonce.t.*)
+ *(.rel.fini)
+ *(.rela.fini)
+ *(.rel.rodata .rel.rodata.* .rel.gnu.linkonce.r.*)
+ *(.rela.rodata .rela.rodata.* .rela.gnu.linkonce.r.*)
+ *(.rel.data .rel.data.* .rel.gnu.linkonce.d.*)
+ *(.rela.data .rela.data.* .rela.gnu.linkonce.d.*)
+ *(.rel.tdata .rel.tdata.* .rel.gnu.linkonce.td.*)
+ *(.rela.tdata .rela.tdata.* .rela.gnu.linkonce.td.*)
+ *(.rel.tbss .rel.tbss.* .rel.gnu.linkonce.tb.*)
+ *(.rela.tbss .rela.tbss.* .rela.gnu.linkonce.tb.*)
+ *(.rel.ctors)
+ *(.rela.ctors)
+ *(.rel.dtors)
+ *(.rela.dtors)
+ *(.rel.got)
+ *(.rela.got)
+ *(.rel.sdata .rel.sdata.* .rel.gnu.linkonce.s.*)
+ *(.rela.sdata .rela.sdata.* .rela.gnu.linkonce.s.*)
+ *(.rel.sbss .rel.sbss.* .rel.gnu.linkonce.sb.*)
+ *(.rela.sbss .rela.sbss.* .rela.gnu.linkonce.sb.*)
+ *(.rel.sdata2 .rel.sdata2.* .rel.gnu.linkonce.s2.*)
+ *(.rela.sdata2 .rela.sdata2.* .rela.gnu.linkonce.s2.*)
+ *(.rel.sbss2 .rel.sbss2.* .rel.gnu.linkonce.sb2.*)
+ *(.rela.sbss2 .rela.sbss2.* .rela.gnu.linkonce.sb2.*)
+ *(.rel.bss .rel.bss.* .rel.gnu.linkonce.b.*)
+ *(.rela.bss .rela.bss.* .rela.gnu.linkonce.b.*)
+ *(.rel.plt)
+ *(.rela.plt)
+ *(.rel.dyn)
+ *(.init)
+ *(.plt)
+ *(.text .stub .text.* .gnu.linkonce.t.*)
+ .text          0x080101b8       0x3c ../stage4_bsp//obj/HAL/src/crt0.o
+                0x080101b8                _start
+ .text          0x080101f4      0x544 obj/default/src/common/fifo_driver/fifo_avalon.o
+                0x080101f4                fifo_is_full
+                0x08010204                fifo_is_empty
+                0x08010218                fifo_perf_reset
+                0x0801022c                fifo_perf_get_stall_ticks
+                0x08010240                fifo_write_u32_blocking
+                0x08010318                fifo_read_u32_blocking
+                0x080103e4                fifo_read_u32_try
+                0x08010410                fifo_write_u16_blocking
+                0x0801052c                fifo_flush_u16_writer
+                0x08010634                fifo_read_u16_blocking
+ .text          0x08010738        0x0 obj/default/src/common/fifo_map.o
+ .text          0x08010738      0x2b8 obj/default/src/common/perf.o
+                0x08010738                perf_now_ticks
+                0x0801074c                perf_ticks_per_sec
+                0x08010768                perf_diff_ticks
+                0x08010794                perf_ticks_to_ms
+                0x080107fc                perf_rate_per_sec_x100
+                0x080108c0                perf_scope_begin
+                0x080108e0                perf_scope_total_ticks
+                0x08010918                perf_scope_stall_ticks
+                0x0801094c                perf_scope_busy_ticks
+ .text          0x080109f0       0xd4 obj/default/src/common/stage_debug.o
+                0x080109f0                stage_on_fifo_stall
+                0x08010a1c                stage_debug_init
+                0x08010a68                stage_set_active
+                0x08010a8c                stage_pulse_shift
+                0x08010aac                stage_printf
+ .text          0x08010ac4      0x188 obj/default/src/src/main.o
+                0x08010ac4                DSP_Division
+ .text.startup  0x08010c4c      0x6d0 obj/default/src/src/main.o
+                0x08010c4c                main
+ .text          0x0801131c      0x110 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/mno-hw-mul\libgcc.a(_muldi3.o)
+                0x0801131c                __muldi3
+ .text          0x0801142c      0x650 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/mno-hw-mul\libgcc.a(_udivdi3.o)
+                0x0801142c                __udivdi3
+ .text          0x08011a7c      0x130 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/mno-hw-mul\libgcc.a(lib2-divmod.o)
+                0x08011af0                __divsi3
+                0x08011b40                __modsi3
+                0x08011b9c                __udivsi3
+                0x08011ba4                __umodsi3
+ .text          0x08011bac       0x28 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/mno-hw-mul\libgcc.a(lib2-mul.o)
+                0x08011bac                __mulsi3
+ .text          0x08011bd4        0x0 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/mno-hw-mul\libgcc.a(_clz.o)
+ .text          0x08011bd4       0xec ../stage4_bsp/\libhal_bsp.a(alt_load.o)
+                0x08011c40                alt_load
+ .text          0x08011cc0       0x78 ../stage4_bsp/\libhal_bsp.a(alt_main.o)
+                0x08011cc0                alt_main
+ .text          0x08011d38       0x44 ../stage4_bsp/\libhal_bsp.a(alt_putstr.o)
+                0x08011d38                alt_putstr
+ .text          0x08011d7c      0x19c ../stage4_bsp/\libhal_bsp.a(alt_tick.o)
+                0x08011d7c                alt_alarm_stop
+                0x08011e14                alt_tick
+ .text          0x08011f18       0xd8 ../stage4_bsp/\libhal_bsp.a(alt_sys_init.o)
+                0x08011f50                alt_irq_init
+                0x08011f84                alt_sys_init
+ .text          0x08011ff0      0x164 ../stage4_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_fd.o)
+                0x08011ff0                altera_avalon_jtag_uart_read_fd
+                0x08012050                altera_avalon_jtag_uart_write_fd
+                0x080120b0                altera_avalon_jtag_uart_close_fd
+                0x08012100                altera_avalon_jtag_uart_ioctl_fd
+ .text          0x08012154      0x3d0 ../stage4_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_init.o)
+                0x08012154                altera_avalon_jtag_uart_init
+                0x080124bc                altera_avalon_jtag_uart_close
+ .text          0x08012524       0xf4 ../stage4_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_ioctl.o)
+                0x08012524                altera_avalon_jtag_uart_ioctl
+ .text          0x08012618      0x218 ../stage4_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_read.o)
+                0x08012618                altera_avalon_jtag_uart_read
+ .text          0x08012830      0x224 ../stage4_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_write.o)
+                0x08012830                altera_avalon_jtag_uart_write
+ .text          0x08012a54       0xfc ../stage4_bsp/\libhal_bsp.a(altera_avalon_timer_sc.o)
+                0x08012ac8                alt_avalon_timer_sc_init
+ .text          0x08012b50      0x140 ../stage4_bsp/\libhal_bsp.a(alt_alarm_start.o)
+                0x08012b50                alt_alarm_start
+ .text          0x08012c90      0x11c ../stage4_bsp/\libhal_bsp.a(alt_close.o)
+                0x08012ce0                close
+ .text          0x08012dac       0x1c ../stage4_bsp/\libhal_bsp.a(alt_dcache_flush_all.o)
+                0x08012dac                alt_dcache_flush_all
+ .text          0x08012dc8       0x2c ../stage4_bsp/\libhal_bsp.a(alt_dev.o)
+ .text          0x08012df4       0xf0 ../stage4_bsp/\libhal_bsp.a(alt_dev_llist_insert.o)
+                0x08012e44                alt_dev_llist_insert
+ .text          0x08012ee4       0x5c ../stage4_bsp/\libhal_bsp.a(alt_do_ctors.o)
+                0x08012ee4                _do_ctors
+ .text          0x08012f40       0x5c ../stage4_bsp/\libhal_bsp.a(alt_do_dtors.o)
+                0x08012f40                _do_dtors
+ .text          0x08012f9c        0x0 ../stage4_bsp/\libhal_bsp.a(alt_errno.o)
+ .text          0x08012f9c       0x1c ../stage4_bsp/\libhal_bsp.a(alt_icache_flush_all.o)
+                0x08012f9c                alt_icache_flush_all
+ .text          0x08012fb8      0x1d8 ../stage4_bsp/\libhal_bsp.a(alt_iic.o)
+                0x08012fb8                alt_ic_isr_register
+                0x08013008                alt_ic_irq_enable
+                0x080130a4                alt_ic_irq_disable
+                0x08013144                alt_ic_irq_enabled
+ .text          0x08013190       0xf0 ../stage4_bsp/\libhal_bsp.a(alt_iic_isr_register.o)
+                0x08013190                alt_iic_isr_register
+ .text          0x08013280      0x158 ../stage4_bsp/\libhal_bsp.a(alt_io_redirect.o)
+                0x08013360                alt_io_redirect
+ .text          0x080133d8        0x0 ../stage4_bsp/\libhal_bsp.a(alt_irq_entry.o)
+ .text          0x080133d8        0x0 ../stage4_bsp/\libhal_bsp.a(alt_irq_handler.o)
+ .text          0x080133d8        0x0 ../stage4_bsp/\libhal_bsp.a(alt_irq_vars.o)
+ .text          0x080133d8      0x298 ../stage4_bsp/\libhal_bsp.a(alt_open.o)
+                0x08013518                open
+ .text          0x08013670       0x80 ../stage4_bsp/\libhal_bsp.a(alt_release_fd.o)
+                0x08013670                alt_release_fd
+ .text          0x080136f0       0x20 ../stage4_bsp/\libhal_bsp.a(altera_nios2_qsys_irq.o)
+                0x080136f0                altera_nios2_qsys_irq_init
+ .text          0x08013710        0x0 ../stage4_bsp/\libhal_bsp.a(alt_exception_entry.o)
+ .text          0x08013710       0x90 ../stage4_bsp/\libhal_bsp.a(alt_find_dev.o)
+                0x08013710                alt_find_dev
+ .text          0x080137a0      0x114 ../stage4_bsp/\libhal_bsp.a(alt_find_file.o)
+                0x080137a0                alt_find_file
+ .text          0x080138b4       0xd4 ../stage4_bsp/\libhal_bsp.a(alt_get_fd.o)
+                0x080138b4                alt_get_fd
+ .text          0x08013988       0x14 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-atexit.o)
+                0x08013988                atexit
+ .text          0x0801399c       0x38 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-exit.o)
+                0x0801399c                exit
+ .text          0x080139d4       0x90 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fputs.o)
+                0x080139d4                _fputs_r
+                0x08013a48                fputs
+ .text          0x08013a64      0x4e4 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fvwrite.o)
+                0x08013a64                __sfvwrite_r
+ .text          0x08013f48        0x0 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-impure.o)
+ .text          0x08013f48        0x0 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-int_errno.o)
+ .text          0x08013f48      0x784 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-mallocr.o)
+                0x08013f48                _malloc_r
+ .text          0x080146cc       0xf8 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-memchr.o)
+                0x080146cc                memchr
+ .text          0x080147c4       0x7c c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-memcmp.o)
+                0x080147c4                memcmp
+ .text          0x08014840      0x140 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-memcpy.o)
+                0x08014840                memcpy
+ .text          0x08014980      0x18c c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-memmove.o)
+                0x08014980                memmove
+ .text          0x08014b0c      0x5fc c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-reallocr.o)
+                0x08014b0c                _realloc_r
+ .text          0x08015108       0x64 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-sbrkr.o)
+                0x08015108                _sbrk_r
+ .text          0x0801516c       0x8c c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-strlen.o)
+                0x0801516c                strlen
+ .text          0x080151f8      0x174 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-wsetup.o)
+                0x080151f8                __swsetup_r
+ .text          0x0801536c      0x130 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-__atexit.o)
+                0x0801536c                __register_exitproc
+ .text          0x0801549c      0x1a0 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-__call_atexit.o)
+                0x0801549c                __call_exitprocs
+ .text          0x0801563c      0x218 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fflush.o)
+                0x0801563c                _fflush_r
+                0x08015824                fflush
+ .text          0x08015854      0x2ec c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-findfp.o)
+                0x08015864                _cleanup_r
+                0x08015870                __sfmoreglue
+                0x080158e8                _cleanup
+                0x080158f8                __sinit
+                0x08015a04                __sfp
+                0x08015b00                __sfp_lock_acquire
+                0x08015b04                __sfp_lock_release
+                0x08015b08                __sinit_lock_acquire
+                0x08015b0c                __sinit_lock_release
+                0x08015b10                __fp_lock_all
+                0x08015b28                __fp_unlock_all
+ .text          0x08015b40      0x40c c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-freer.o)
+                0x08015b40                _malloc_trim_r
+                0x08015c7c                _free_r
+ .text          0x08015f4c      0x160 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fwalk.o)
+                0x08015f4c                _fwalk
+                0x08015ff4                _fwalk_reent
+ .text          0x080160ac      0x1a8 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-makebuf.o)
+                0x080160ac                __smakebuf_r
+ .text          0x08016254       0xdc c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-memset.o)
+                0x08016254                memset
+ .text          0x08016330      0x140 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-stdio.o)
+                0x08016330                __sread
+                0x08016384                __swrite
+                0x0801640c                __sseek
+                0x08016468                __sclose
+ .text          0x08016470       0x6c c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-writer.o)
+                0x08016470                _write_r
+ .text          0x080164dc       0x64 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-closer.o)
+                0x080164dc                _close_r
+ .text          0x08016540      0x150 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fclose.o)
+                0x08016540                _fclose_r
+                0x0801667c                fclose
+ .text          0x08016690       0x68 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fstatr.o)
+                0x08016690                _fstat_r
+ .text          0x080166f8       0x64 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-isattyr.o)
+                0x080166f8                _isatty_r
+ .text          0x0801675c       0x6c c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-lseekr.o)
+                0x0801675c                _lseek_r
+ .text          0x080167c8       0x6c c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-readr.o)
+                0x080167c8                _read_r
+ .text          0x08016834       0x3c ../stage4_bsp/\libhal_bsp.a(alt_exit.o)
+                0x08016834                _exit
+ .text          0x08016870      0x100 ../stage4_bsp/\libhal_bsp.a(alt_fstat.o)
+                0x080168c0                fstat
+ .text          0x08016970       0xf4 ../stage4_bsp/\libhal_bsp.a(alt_isatty.o)
+                0x080169c0                isatty
+ .text          0x08016a64      0x124 ../stage4_bsp/\libhal_bsp.a(alt_lseek.o)
+                0x08016ab4                lseek
+ .text          0x08016b88       0x40 ../stage4_bsp/\libhal_bsp.a(alt_malloc_lock.o)
+                0x08016b88                __malloc_lock
+                0x08016ba8                __malloc_unlock
+ .text          0x08016bc8      0x144 ../stage4_bsp/\libhal_bsp.a(alt_read.o)
+                0x08016c18                read
+ .text          0x08016d0c       0xb0 ../stage4_bsp/\libhal_bsp.a(alt_sbrk.o)
+                0x08016d0c                sbrk
+ .text          0x08016dbc      0x140 ../stage4_bsp/\libhal_bsp.a(alt_write.o)
+                0x08016e0c                write
+ *(.gnu.warning.*)
+ *(.fini)
+                0x08016efc                PROVIDE (__etext, ABSOLUTE (.))
+                0x08016efc                PROVIDE (_etext, ABSOLUTE (.))
+                0x08016efc                PROVIDE (etext, ABSOLUTE (.))
+ *(.eh_frame_hdr)
+                0x08016efc                . = ALIGN (0x4)
+                0x08016efc                PROVIDE (__preinit_array_start, ABSOLUTE (.))
+ *(.preinit_array)
+                0x08016efc                PROVIDE (__preinit_array_end, ABSOLUTE (.))
+                0x08016efc                PROVIDE (__init_array_start, ABSOLUTE (.))
+ *(.init_array)
+                0x08016efc                PROVIDE (__init_array_end, ABSOLUTE (.))
+                0x08016efc                PROVIDE (__fini_array_start, ABSOLUTE (.))
+ *(.fini_array)
+                0x08016efc                PROVIDE (__fini_array_end, ABSOLUTE (.))
+ *(.eh_frame)
+ *(.gcc_except_table .gcc_except_table.*)
+ *(.dynamic)
+                0x08016efc                PROVIDE (__CTOR_LIST__, ABSOLUTE (.))
+ *(.ctors)
+ *(SORT(.ctors.*))
+                0x08016efc                PROVIDE (__CTOR_END__, ABSOLUTE (.))
+                0x08016efc                PROVIDE (__DTOR_LIST__, ABSOLUTE (.))
+ *(.dtors)
+ *(SORT(.dtors.*))
+                0x08016efc                PROVIDE (__DTOR_END__, ABSOLUTE (.))
+ *(.jcr)
+                0x08016efc                . = ALIGN (0x4)
+
+.rodata         0x08016efc      0x1bc
+                0x08016efc                PROVIDE (__ram_rodata_start, ABSOLUTE (.))
+                0x08016efc                . = ALIGN (0x4)
+ *(.rodata .rodata.* .gnu.linkonce.r.*)
+ .rodata.str1.4
+                0x08016efc       0x14 obj/default/src/src/main.o
+ .rodata        0x08016f10       0x80 obj/default/src/src/main.o
+ .rodata        0x08016f90      0x100 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/mno-hw-mul\libgcc.a(_clz.o)
+                0x08016f90                __clz_tab
+ .rodata        0x08017090        0xc ../stage4_bsp/\libhal_bsp.a(alt_main.o)
+ .rodata        0x0801709c        0xc ../stage4_bsp/\libhal_bsp.a(alt_sys_init.o)
+ .rodata        0x080170a8        0xc ../stage4_bsp/\libhal_bsp.a(alt_dev.o)
+ .rodata.str1.4
+                0x080170b4        0x4 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-impure.o)
+ *(.rodata1)
+                0x080170b8                . = ALIGN (0x4)
+                0x080170b8                PROVIDE (__ram_rodata_end, ABSOLUTE (.))
+                0x08016efc                PROVIDE (__flash_rodata_start, LOADADDR (.rodata))
+
+.rwdata         0x03800000     0x1adc load address 0x080170b8
+                0x03800000                PROVIDE (__ram_rwdata_start, ABSOLUTE (.))
+                0x03800000                . = ALIGN (0x4)
+ *(.got.plt)
+ *(.got)
+ *(.data1)
+ *(.data .data.* .gnu.linkonce.d.*)
+ .data          0x03800000        0x0 ../stage4_bsp//obj/HAL/src/crt0.o
+ .data          0x03800000        0x0 obj/default/src/common/fifo_driver/fifo_avalon.o
+ .data          0x03800000       0x54 obj/default/src/common/fifo_map.o
+                0x03800000                FIFO_S1_S4_CTRL
+                0x0380001c                FIFO_S4_S5_DATA
+                0x03800038                FIFO_S3_S4_COEFF
+ .data          0x03800054        0x0 obj/default/src/common/perf.o
+ .data          0x03800054        0x0 obj/default/src/common/stage_debug.o
+ .data          0x03800054       0x40 obj/default/src/src/main.o
+                0x03800054                zigzag_table
+ .data          0x03800094        0x0 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/mno-hw-mul\libgcc.a(_muldi3.o)
+ .data          0x03800094        0x0 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/mno-hw-mul\libgcc.a(_udivdi3.o)
+ .data          0x03800094        0x0 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/mno-hw-mul\libgcc.a(lib2-divmod.o)
+ .data          0x03800094        0x0 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/mno-hw-mul\libgcc.a(lib2-mul.o)
+ .data          0x03800094        0x0 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/mno-hw-mul\libgcc.a(_clz.o)
+ .data          0x03800094        0x0 ../stage4_bsp/\libhal_bsp.a(alt_load.o)
+ .data          0x03800094        0x0 ../stage4_bsp/\libhal_bsp.a(alt_main.o)
+ .data          0x03800094        0x0 ../stage4_bsp/\libhal_bsp.a(alt_putstr.o)
+ .data          0x03800094        0x0 ../stage4_bsp/\libhal_bsp.a(alt_tick.o)
+ .data          0x03800094     0x1060 ../stage4_bsp/\libhal_bsp.a(alt_sys_init.o)
+ .data          0x038010f4        0x0 ../stage4_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_fd.o)
+ .data          0x038010f4        0x0 ../stage4_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_init.o)
+ .data          0x038010f4        0x0 ../stage4_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_ioctl.o)
+ .data          0x038010f4        0x0 ../stage4_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_read.o)
+ .data          0x038010f4        0x0 ../stage4_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_write.o)
+ .data          0x038010f4        0x0 ../stage4_bsp/\libhal_bsp.a(altera_avalon_timer_sc.o)
+ .data          0x038010f4        0x0 ../stage4_bsp/\libhal_bsp.a(alt_alarm_start.o)
+ .data          0x038010f4        0x0 ../stage4_bsp/\libhal_bsp.a(alt_close.o)
+ .data          0x038010f4        0x0 ../stage4_bsp/\libhal_bsp.a(alt_dcache_flush_all.o)
+ .data          0x038010f4      0x1a8 ../stage4_bsp/\libhal_bsp.a(alt_dev.o)
+                0x038010f4                alt_dev_null
+                0x0380111c                alt_fd_list
+ .data          0x0380129c        0x0 ../stage4_bsp/\libhal_bsp.a(alt_dev_llist_insert.o)
+ .data          0x0380129c        0x0 ../stage4_bsp/\libhal_bsp.a(alt_do_ctors.o)
+ .data          0x0380129c        0x0 ../stage4_bsp/\libhal_bsp.a(alt_do_dtors.o)
+ .data          0x0380129c        0x0 ../stage4_bsp/\libhal_bsp.a(alt_errno.o)
+ .data          0x0380129c        0x0 ../stage4_bsp/\libhal_bsp.a(alt_icache_flush_all.o)
+ .data          0x0380129c        0x0 ../stage4_bsp/\libhal_bsp.a(alt_iic.o)
+ .data          0x0380129c        0x0 ../stage4_bsp/\libhal_bsp.a(alt_iic_isr_register.o)
+ .data          0x0380129c        0x0 ../stage4_bsp/\libhal_bsp.a(alt_io_redirect.o)
+ .data          0x0380129c        0x0 ../stage4_bsp/\libhal_bsp.a(alt_irq_entry.o)
+ .data          0x0380129c        0x0 ../stage4_bsp/\libhal_bsp.a(alt_irq_handler.o)
+ .data          0x0380129c        0x0 ../stage4_bsp/\libhal_bsp.a(alt_irq_vars.o)
+ .data          0x0380129c        0x0 ../stage4_bsp/\libhal_bsp.a(alt_open.o)
+ .data          0x0380129c        0x0 ../stage4_bsp/\libhal_bsp.a(alt_release_fd.o)
+ .data          0x0380129c        0x0 ../stage4_bsp/\libhal_bsp.a(altera_nios2_qsys_irq.o)
+ .data          0x0380129c        0x0 ../stage4_bsp/\libhal_bsp.a(alt_exception_entry.o)
+ .data          0x0380129c        0x0 ../stage4_bsp/\libhal_bsp.a(alt_find_dev.o)
+ .data          0x0380129c        0x0 ../stage4_bsp/\libhal_bsp.a(alt_find_file.o)
+ .data          0x0380129c        0x0 ../stage4_bsp/\libhal_bsp.a(alt_get_fd.o)
+ .data          0x0380129c        0x0 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-atexit.o)
+ .data          0x0380129c        0x0 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-exit.o)
+ .data          0x0380129c        0x0 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fputs.o)
+ .data          0x0380129c        0x0 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fvwrite.o)
+ .data          0x0380129c      0x400 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-impure.o)
+ .data          0x0380169c        0x0 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-int_errno.o)
+ .data          0x0380169c      0x408 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-mallocr.o)
+                0x0380169c                __malloc_av_
+ .data          0x03801aa4        0x0 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-memchr.o)
+ .data          0x03801aa4        0x0 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-memcmp.o)
+ .data          0x03801aa4        0x0 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-memcpy.o)
+ .data          0x03801aa4        0x0 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-memmove.o)
+ .data          0x03801aa4        0x0 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-reallocr.o)
+ .data          0x03801aa4        0x0 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-sbrkr.o)
+ .data          0x03801aa4        0x0 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-strlen.o)
+ .data          0x03801aa4        0x0 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-wsetup.o)
+ .data          0x03801aa4        0x0 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-__atexit.o)
+ .data          0x03801aa4        0x0 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-__call_atexit.o)
+ .data          0x03801aa4        0x0 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fflush.o)
+ .data          0x03801aa4        0x0 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-findfp.o)
+ .data          0x03801aa4        0x0 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-freer.o)
+ .data          0x03801aa4        0x0 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fwalk.o)
+ .data          0x03801aa4        0x0 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-makebuf.o)
+ .data          0x03801aa4        0x0 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-memset.o)
+ .data          0x03801aa4        0x0 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-stdio.o)
+ .data          0x03801aa4        0x0 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-writer.o)
+ .data          0x03801aa4        0x0 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-closer.o)
+ .data          0x03801aa4        0x0 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fclose.o)
+ .data          0x03801aa4        0x0 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fstatr.o)
+ .data          0x03801aa4        0x0 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-isattyr.o)
+ .data          0x03801aa4        0x0 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-lseekr.o)
+ .data          0x03801aa4        0x0 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-readr.o)
+ .data          0x03801aa4        0x0 ../stage4_bsp/\libhal_bsp.a(alt_exit.o)
+ .data          0x03801aa4        0x0 ../stage4_bsp/\libhal_bsp.a(alt_fstat.o)
+ .data          0x03801aa4        0x0 ../stage4_bsp/\libhal_bsp.a(alt_isatty.o)
+ .data          0x03801aa4        0x0 ../stage4_bsp/\libhal_bsp.a(alt_lseek.o)
+ .data          0x03801aa4        0x0 ../stage4_bsp/\libhal_bsp.a(alt_malloc_lock.o)
+ .data          0x03801aa4        0x0 ../stage4_bsp/\libhal_bsp.a(alt_read.o)
+ .data          0x03801aa4        0x0 ../stage4_bsp/\libhal_bsp.a(alt_sbrk.o)
+ .data          0x03801aa4        0x0 ../stage4_bsp/\libhal_bsp.a(alt_write.o)
+                0x03809aa4                _gp = ABSOLUTE ((. + 0x8000))
+                0x03809aa4                PROVIDE (gp, _gp)
+ *(.rwdata .rwdata.*)
+ *(.sdata .sdata.* .gnu.linkonce.s.*)
+ .sdata         0x03801aa4        0x8 ../stage4_bsp/\libhal_bsp.a(alt_tick.o)
+                0x03801aa4                alt_alarm_list
+ .sdata         0x03801aac       0x14 ../stage4_bsp/\libhal_bsp.a(alt_dev.o)
+                0x03801aac                alt_fs_list
+                0x03801ab4                alt_dev_list
+                0x03801abc                alt_max_fd
+ .sdata         0x03801ac0        0x4 ../stage4_bsp/\libhal_bsp.a(alt_errno.o)
+                0x03801ac0                alt_errno
+ .sdata         0x03801ac4        0x4 ../stage4_bsp/\libhal_bsp.a(alt_irq_vars.o)
+                0x03801ac4                alt_priority_mask
+ .sdata         0x03801ac8        0x8 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-impure.o)
+                0x03801ac8                _global_impure_ptr
+                0x03801acc                _impure_ptr
+ .sdata         0x03801ad0        0x8 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-mallocr.o)
+                0x03801ad0                __malloc_sbrk_base
+                0x03801ad4                __malloc_trim_threshold
+ .sdata         0x03801ad8        0x4 ../stage4_bsp/\libhal_bsp.a(alt_sbrk.o)
+ *(.sdata2 .sdata2.* .gnu.linkonce.s2.*)
+                0x03801adc                . = ALIGN (0x4)
+                0x03801adc                _edata = ABSOLUTE (.)
+                0x03801adc                PROVIDE (edata, ABSOLUTE (.))
+                0x03801adc                PROVIDE (__ram_rwdata_end, ABSOLUTE (.))
+                0x080170b8                PROVIDE (__flash_rwdata_start, LOADADDR (.rwdata))
+
+.bss            0x03801adc      0x5e0 load address 0x08018b94
+                0x03801adc                __bss_start = ABSOLUTE (.)
+                0x03801adc                PROVIDE (__sbss_start, ABSOLUTE (.))
+                0x03801adc                PROVIDE (___sbss_start, ABSOLUTE (.))
+ *(.dynsbss)
+ *(.sbss .sbss.* .gnu.linkonce.sb.*)
+ .sbss          0x03801adc        0xc obj/default/src/common/fifo_driver/fifo_avalon.o
+                0x03801adc                g_fifo_stall_hook
+ .sbss          0x03801ae8       0x14 obj/default/src/common/stage_debug.o
+ .sbss          0x03801afc        0xc ../stage4_bsp/\libhal_bsp.a(alt_main.o)
+                0x03801afc                alt_argc
+                0x03801b00                alt_argv
+                0x03801b04                alt_envp
+ .sbss          0x03801b08        0x8 ../stage4_bsp/\libhal_bsp.a(alt_tick.o)
+                0x03801b08                _alt_tick_rate
+                0x03801b0c                _alt_nticks
+ .sbss          0x03801b10        0x4 ../stage4_bsp/\libhal_bsp.a(alt_irq_vars.o)
+                0x03801b10                alt_irq_active
+ .sbss          0x03801b14        0x4 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-int_errno.o)
+                0x03801b14                errno
+ .sbss          0x03801b18        0xc c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-mallocr.o)
+                0x03801b18                __malloc_max_total_mem
+                0x03801b1c                __malloc_max_sbrked_mem
+                0x03801b20                __malloc_top_pad
+ *(.sbss2 .sbss2.* .gnu.linkonce.sb2.*)
+ *(.scommon)
+                0x03801b24                PROVIDE (__sbss_end, ABSOLUTE (.))
+                0x03801b24                PROVIDE (___sbss_end, ABSOLUTE (.))
+ *(.dynbss)
+ *(.bss .bss.* .gnu.linkonce.b.*)
+ .bss           0x03801b24        0x0 ../stage4_bsp//obj/HAL/src/crt0.o
+ .bss           0x03801b24        0x0 obj/default/src/common/fifo_driver/fifo_avalon.o
+ .bss           0x03801b24       0xe0 obj/default/src/common/fifo_map.o
+                0x03801b24                FIFO_S5_S6_DONE
+                0x03801b40                FIFO_S1_S6_NAME
+                0x03801b5c                FIFO_S5_S6_BYTES
+                0x03801b78                FIFO_S1_S5_CTRL
+                0x03801b94                FIFO_S2_S3_DATA
+                0x03801bb0                FIFO_S1_S2_CR
+                0x03801bcc                FIFO_S1_S2_CB
+                0x03801be8                FIFO_S1_S2_Y
+ .bss           0x03801c04        0x0 obj/default/src/common/perf.o
+ .bss           0x03801c04        0x0 obj/default/src/common/stage_debug.o
+ .bss           0x03801c04        0x0 obj/default/src/src/main.o
+ .bss           0x03801c04        0x0 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/mno-hw-mul\libgcc.a(_muldi3.o)
+ .bss           0x03801c04        0x0 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/mno-hw-mul\libgcc.a(_udivdi3.o)
+ .bss           0x03801c04        0x0 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/mno-hw-mul\libgcc.a(lib2-divmod.o)
+ .bss           0x03801c04        0x0 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/mno-hw-mul\libgcc.a(lib2-mul.o)
+ .bss           0x03801c04        0x0 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/mno-hw-mul\libgcc.a(_clz.o)
+ .bss           0x03801c04        0x0 ../stage4_bsp/\libhal_bsp.a(alt_load.o)
+ .bss           0x03801c04        0x0 ../stage4_bsp/\libhal_bsp.a(alt_main.o)
+ .bss           0x03801c04        0x0 ../stage4_bsp/\libhal_bsp.a(alt_putstr.o)
+ .bss           0x03801c04        0x0 ../stage4_bsp/\libhal_bsp.a(alt_tick.o)
+ .bss           0x03801c04        0x0 ../stage4_bsp/\libhal_bsp.a(alt_sys_init.o)
+ .bss           0x03801c04        0x0 ../stage4_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_fd.o)
+ .bss           0x03801c04        0x0 ../stage4_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_init.o)
+ .bss           0x03801c04        0x0 ../stage4_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_ioctl.o)
+ .bss           0x03801c04        0x0 ../stage4_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_read.o)
+ .bss           0x03801c04        0x0 ../stage4_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_write.o)
+ .bss           0x03801c04        0x0 ../stage4_bsp/\libhal_bsp.a(altera_avalon_timer_sc.o)
+ .bss           0x03801c04        0x0 ../stage4_bsp/\libhal_bsp.a(alt_alarm_start.o)
+ .bss           0x03801c04        0x0 ../stage4_bsp/\libhal_bsp.a(alt_close.o)
+ .bss           0x03801c04        0x0 ../stage4_bsp/\libhal_bsp.a(alt_dcache_flush_all.o)
+ .bss           0x03801c04        0x0 ../stage4_bsp/\libhal_bsp.a(alt_dev.o)
+ .bss           0x03801c04        0x0 ../stage4_bsp/\libhal_bsp.a(alt_dev_llist_insert.o)
+ .bss           0x03801c04        0x0 ../stage4_bsp/\libhal_bsp.a(alt_do_ctors.o)
+ .bss           0x03801c04        0x0 ../stage4_bsp/\libhal_bsp.a(alt_do_dtors.o)
+ .bss           0x03801c04        0x0 ../stage4_bsp/\libhal_bsp.a(alt_errno.o)
+ .bss           0x03801c04        0x0 ../stage4_bsp/\libhal_bsp.a(alt_icache_flush_all.o)
+ .bss           0x03801c04        0x0 ../stage4_bsp/\libhal_bsp.a(alt_iic.o)
+ .bss           0x03801c04        0x0 ../stage4_bsp/\libhal_bsp.a(alt_iic_isr_register.o)
+ .bss           0x03801c04        0x0 ../stage4_bsp/\libhal_bsp.a(alt_io_redirect.o)
+ .bss           0x03801c04        0x0 ../stage4_bsp/\libhal_bsp.a(alt_irq_entry.o)
+ .bss           0x03801c04        0x0 ../stage4_bsp/\libhal_bsp.a(alt_irq_handler.o)
+ .bss           0x03801c04        0x0 ../stage4_bsp/\libhal_bsp.a(alt_irq_vars.o)
+ .bss           0x03801c04        0x0 ../stage4_bsp/\libhal_bsp.a(alt_open.o)
+ .bss           0x03801c04        0x0 ../stage4_bsp/\libhal_bsp.a(alt_release_fd.o)
+ .bss           0x03801c04        0x0 ../stage4_bsp/\libhal_bsp.a(altera_nios2_qsys_irq.o)
+ .bss           0x03801c04        0x0 ../stage4_bsp/\libhal_bsp.a(alt_exception_entry.o)
+ .bss           0x03801c04        0x0 ../stage4_bsp/\libhal_bsp.a(alt_find_dev.o)
+ .bss           0x03801c04        0x0 ../stage4_bsp/\libhal_bsp.a(alt_find_file.o)
+ .bss           0x03801c04        0x0 ../stage4_bsp/\libhal_bsp.a(alt_get_fd.o)
+ .bss           0x03801c04        0x0 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-atexit.o)
+ .bss           0x03801c04        0x0 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-exit.o)
+ .bss           0x03801c04        0x0 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fputs.o)
+ .bss           0x03801c04        0x0 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fvwrite.o)
+ .bss           0x03801c04        0x0 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-impure.o)
+ .bss           0x03801c04        0x0 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-int_errno.o)
+ .bss           0x03801c04       0x28 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-mallocr.o)
+                0x03801c04                __malloc_current_mallinfo
+ .bss           0x03801c2c        0x0 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-memchr.o)
+ .bss           0x03801c2c        0x0 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-memcmp.o)
+ .bss           0x03801c2c        0x0 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-memcpy.o)
+ .bss           0x03801c2c        0x0 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-memmove.o)
+ .bss           0x03801c2c        0x0 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-reallocr.o)
+ .bss           0x03801c2c        0x0 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-sbrkr.o)
+ .bss           0x03801c2c        0x0 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-strlen.o)
+ .bss           0x03801c2c        0x0 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-wsetup.o)
+ .bss           0x03801c2c        0x0 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-__atexit.o)
+ .bss           0x03801c2c        0x0 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-__call_atexit.o)
+ .bss           0x03801c2c        0x0 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fflush.o)
+ .bss           0x03801c2c        0x0 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-findfp.o)
+ .bss           0x03801c2c        0x0 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-freer.o)
+ .bss           0x03801c2c        0x0 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fwalk.o)
+ .bss           0x03801c2c        0x0 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-makebuf.o)
+ .bss           0x03801c2c        0x0 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-memset.o)
+ .bss           0x03801c2c        0x0 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-stdio.o)
+ .bss           0x03801c2c        0x0 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-writer.o)
+ .bss           0x03801c2c        0x0 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-closer.o)
+ .bss           0x03801c2c        0x0 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fclose.o)
+ .bss           0x03801c2c        0x0 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fstatr.o)
+ .bss           0x03801c2c        0x0 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-isattyr.o)
+ .bss           0x03801c2c        0x0 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-lseekr.o)
+ .bss           0x03801c2c        0x0 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-readr.o)
+ .bss           0x03801c2c        0x0 ../stage4_bsp/\libhal_bsp.a(alt_exit.o)
+ .bss           0x03801c2c        0x0 ../stage4_bsp/\libhal_bsp.a(alt_fstat.o)
+ .bss           0x03801c2c        0x0 ../stage4_bsp/\libhal_bsp.a(alt_isatty.o)
+ .bss           0x03801c2c        0x0 ../stage4_bsp/\libhal_bsp.a(alt_lseek.o)
+ .bss           0x03801c2c        0x0 ../stage4_bsp/\libhal_bsp.a(alt_malloc_lock.o)
+ .bss           0x03801c2c        0x0 ../stage4_bsp/\libhal_bsp.a(alt_read.o)
+ .bss           0x03801c2c        0x0 ../stage4_bsp/\libhal_bsp.a(alt_sbrk.o)
+ .bss           0x03801c2c        0x0 ../stage4_bsp/\libhal_bsp.a(alt_write.o)
+ *(COMMON)
+ COMMON         0x03801c2c      0x200 obj/default/src/src/main.o
+                0x03801c2c                Temp
+                0x03801cac                Lqt
+                0x03801cec                ILqt
+                0x03801d6c                Cqt
+                0x03801dac                ICqt
+ COMMON         0x03801e2c      0x100 ../stage4_bsp/\libhal_bsp.a(alt_irq_handler.o)
+                0x03801e2c                alt_irq
+ COMMON         0x03801f2c      0x190 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-atexit.o)
+                0x03801f2c                _atexit0
+                0x038020bc                . = ALIGN (0x4)
+                0x038020bc                __bss_end = ABSOLUTE (.)
+
+.sdram_controller
+                0x038020bc        0x0 load address 0x08018b94
+                0x038020bc                PROVIDE (_alt_partition_sdram_controller_start, ABSOLUTE (.))
+ *(.sdram_controller .sdram_controller. sdram_controller.*)
+                0x038020bc                . = ALIGN (0x4)
+                0x038020bc                PROVIDE (_alt_partition_sdram_controller_end, ABSOLUTE (.))
+                0x038020bc                _end = ABSOLUTE (.)
+                0x038020bc                end = ABSOLUTE (.)
+                0x038020bc                __alt_stack_base = ABSOLUTE (.)
+                0x08018b94                PROVIDE (_alt_partition_sdram_controller_load_addr, LOADADDR (.sdram_controller))
+
+.onchi_mem_4    0x08018b94        0x0
+                0x08018b94                PROVIDE (_alt_partition_onchi_mem_4_start, ABSOLUTE (.))
+ *(.onchi_mem_4 .onchi_mem_4. onchi_mem_4.*)
+                0x08018b94                . = ALIGN (0x4)
+                0x08018b94                PROVIDE (_alt_partition_onchi_mem_4_end, ABSOLUTE (.))
+                0x08018b94                PROVIDE (_alt_partition_onchi_mem_4_load_addr, LOADADDR (.onchi_mem_4))
+
+.stab
+ *(.stab)
+
+.stabstr
+ *(.stabstr)
+
+.stab.excl
+ *(.stab.excl)
+
+.stab.exclstr
+ *(.stab.exclstr)
+
+.stab.index
+ *(.stab.index)
+
+.stab.indexstr
+ *(.stab.indexstr)
+
+.comment        0x00000000       0x23
+ *(.comment)
+ .comment       0x00000000       0x23 obj/default/src/common/fifo_driver/fifo_avalon.o
+                                 0x24 (size before relaxing)
+ .comment       0x00000000       0x24 obj/default/src/common/fifo_map.o
+ .comment       0x00000000       0x24 obj/default/src/common/perf.o
+ .comment       0x00000000       0x24 obj/default/src/common/stage_debug.o
+ .comment       0x00000000       0x24 obj/default/src/src/main.o
+ .comment       0x00000000       0x24 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/mno-hw-mul\libgcc.a(_muldi3.o)
+ .comment       0x00000000       0x24 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/mno-hw-mul\libgcc.a(_udivdi3.o)
+ .comment       0x00000000       0x24 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/mno-hw-mul\libgcc.a(lib2-divmod.o)
+ .comment       0x00000000       0x24 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/mno-hw-mul\libgcc.a(lib2-mul.o)
+ .comment       0x00000000       0x24 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/mno-hw-mul\libgcc.a(_clz.o)
+ .comment       0x00000000       0x24 ../stage4_bsp/\libhal_bsp.a(alt_load.o)
+ .comment       0x00000000       0x24 ../stage4_bsp/\libhal_bsp.a(alt_main.o)
+ .comment       0x00000000       0x24 ../stage4_bsp/\libhal_bsp.a(alt_putstr.o)
+ .comment       0x00000000       0x24 ../stage4_bsp/\libhal_bsp.a(alt_tick.o)
+ .comment       0x00000000       0x24 ../stage4_bsp/\libhal_bsp.a(alt_sys_init.o)
+ .comment       0x00000000       0x24 ../stage4_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_fd.o)
+ .comment       0x00000000       0x24 ../stage4_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_init.o)
+ .comment       0x00000000       0x24 ../stage4_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_ioctl.o)
+ .comment       0x00000000       0x24 ../stage4_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_read.o)
+ .comment       0x00000000       0x24 ../stage4_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_write.o)
+ .comment       0x00000000       0x24 ../stage4_bsp/\libhal_bsp.a(altera_avalon_timer_sc.o)
+ .comment       0x00000000       0x24 ../stage4_bsp/\libhal_bsp.a(alt_alarm_start.o)
+ .comment       0x00000000       0x24 ../stage4_bsp/\libhal_bsp.a(alt_close.o)
+ .comment       0x00000000       0x24 ../stage4_bsp/\libhal_bsp.a(alt_dcache_flush_all.o)
+ .comment       0x00000000       0x24 ../stage4_bsp/\libhal_bsp.a(alt_dev.o)
+ .comment       0x00000000       0x24 ../stage4_bsp/\libhal_bsp.a(alt_dev_llist_insert.o)
+ .comment       0x00000000       0x24 ../stage4_bsp/\libhal_bsp.a(alt_do_ctors.o)
+ .comment       0x00000000       0x24 ../stage4_bsp/\libhal_bsp.a(alt_do_dtors.o)
+ .comment       0x00000000       0x24 ../stage4_bsp/\libhal_bsp.a(alt_errno.o)
+ .comment       0x00000000       0x24 ../stage4_bsp/\libhal_bsp.a(alt_icache_flush_all.o)
+ .comment       0x00000000       0x24 ../stage4_bsp/\libhal_bsp.a(alt_iic.o)
+ .comment       0x00000000       0x24 ../stage4_bsp/\libhal_bsp.a(alt_iic_isr_register.o)
+ .comment       0x00000000       0x24 ../stage4_bsp/\libhal_bsp.a(alt_io_redirect.o)
+ .comment       0x00000000       0x24 ../stage4_bsp/\libhal_bsp.a(alt_irq_handler.o)
+ .comment       0x00000000       0x24 ../stage4_bsp/\libhal_bsp.a(alt_irq_vars.o)
+ .comment       0x00000000       0x24 ../stage4_bsp/\libhal_bsp.a(alt_open.o)
+ .comment       0x00000000       0x24 ../stage4_bsp/\libhal_bsp.a(alt_release_fd.o)
+ .comment       0x00000000       0x24 ../stage4_bsp/\libhal_bsp.a(altera_nios2_qsys_irq.o)
+ .comment       0x00000000       0x24 ../stage4_bsp/\libhal_bsp.a(alt_find_dev.o)
+ .comment       0x00000000       0x24 ../stage4_bsp/\libhal_bsp.a(alt_find_file.o)
+ .comment       0x00000000       0x24 ../stage4_bsp/\libhal_bsp.a(alt_get_fd.o)
+ .comment       0x00000000       0x24 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-atexit.o)
+ .comment       0x00000000       0x24 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-exit.o)
+ .comment       0x00000000       0x24 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fputs.o)
+ .comment       0x00000000       0x24 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fvwrite.o)
+ .comment       0x00000000       0x24 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-impure.o)
+ .comment       0x00000000       0x24 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-int_errno.o)
+ .comment       0x00000000       0x24 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-mallocr.o)
+ .comment       0x00000000       0x24 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-memchr.o)
+ .comment       0x00000000       0x24 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-memcmp.o)
+ .comment       0x00000000       0x24 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-memcpy.o)
+ .comment       0x00000000       0x24 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-memmove.o)
+ .comment       0x00000000       0x24 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-reallocr.o)
+ .comment       0x00000000       0x24 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-sbrkr.o)
+ .comment       0x00000000       0x24 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-strlen.o)
+ .comment       0x00000000       0x24 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-wsetup.o)
+ .comment       0x00000000       0x24 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-__atexit.o)
+ .comment       0x00000000       0x24 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-__call_atexit.o)
+ .comment       0x00000000       0x24 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fflush.o)
+ .comment       0x00000000       0x24 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-findfp.o)
+ .comment       0x00000000       0x24 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-freer.o)
+ .comment       0x00000000       0x24 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fwalk.o)
+ .comment       0x00000000       0x24 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-makebuf.o)
+ .comment       0x00000000       0x24 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-memset.o)
+ .comment       0x00000000       0x24 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-stdio.o)
+ .comment       0x00000000       0x24 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-writer.o)
+ .comment       0x00000000       0x24 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-closer.o)
+ .comment       0x00000000       0x24 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fclose.o)
+ .comment       0x00000000       0x24 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fstatr.o)
+ .comment       0x00000000       0x24 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-isattyr.o)
+ .comment       0x00000000       0x24 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-lseekr.o)
+ .comment       0x00000000       0x24 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-readr.o)
+ .comment       0x00000000       0x24 ../stage4_bsp/\libhal_bsp.a(alt_exit.o)
+ .comment       0x00000000       0x24 ../stage4_bsp/\libhal_bsp.a(alt_fstat.o)
+ .comment       0x00000000       0x24 ../stage4_bsp/\libhal_bsp.a(alt_isatty.o)
+ .comment       0x00000000       0x24 ../stage4_bsp/\libhal_bsp.a(alt_lseek.o)
+ .comment       0x00000000       0x24 ../stage4_bsp/\libhal_bsp.a(alt_malloc_lock.o)
+ .comment       0x00000000       0x24 ../stage4_bsp/\libhal_bsp.a(alt_read.o)
+ .comment       0x00000000       0x24 ../stage4_bsp/\libhal_bsp.a(alt_sbrk.o)
+ .comment       0x00000000       0x24 ../stage4_bsp/\libhal_bsp.a(alt_write.o)
+
+.debug
+ *(.debug)
+
+.line
+ *(.line)
+
+.debug_srcinfo
+ *(.debug_srcinfo)
+
+.debug_sfnames
+ *(.debug_sfnames)
+
+.debug_aranges  0x00000000      0xa68
+ *(.debug_aranges)
+ .debug_aranges
+                0x00000000       0x28 ../stage4_bsp//obj/HAL/src/crt0.o
+ .debug_aranges
+                0x00000028       0x20 obj/default/src/common/fifo_driver/fifo_avalon.o
+ .debug_aranges
+                0x00000048       0x18 obj/default/src/common/fifo_map.o
+ .debug_aranges
+                0x00000060       0x20 obj/default/src/common/perf.o
+ .debug_aranges
+                0x00000080       0x20 obj/default/src/common/stage_debug.o
+ .debug_aranges
+                0x000000a0       0x28 obj/default/src/src/main.o
+ .debug_aranges
+                0x000000c8       0x20 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/mno-hw-mul\libgcc.a(_muldi3.o)
+ .debug_aranges
+                0x000000e8       0x20 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/mno-hw-mul\libgcc.a(_udivdi3.o)
+ .debug_aranges
+                0x00000108       0x20 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/mno-hw-mul\libgcc.a(lib2-divmod.o)
+ .debug_aranges
+                0x00000128       0x20 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/mno-hw-mul\libgcc.a(lib2-mul.o)
+ .debug_aranges
+                0x00000148       0x18 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/mno-hw-mul\libgcc.a(_clz.o)
+ .debug_aranges
+                0x00000160       0x20 ../stage4_bsp/\libhal_bsp.a(alt_load.o)
+ .debug_aranges
+                0x00000180       0x20 ../stage4_bsp/\libhal_bsp.a(alt_main.o)
+ .debug_aranges
+                0x000001a0       0x20 ../stage4_bsp/\libhal_bsp.a(alt_putstr.o)
+ .debug_aranges
+                0x000001c0       0x20 ../stage4_bsp/\libhal_bsp.a(alt_tick.o)
+ .debug_aranges
+                0x000001e0       0x20 ../stage4_bsp/\libhal_bsp.a(alt_sys_init.o)
+ .debug_aranges
+                0x00000200       0x20 ../stage4_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_fd.o)
+ .debug_aranges
+                0x00000220       0x20 ../stage4_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_init.o)
+ .debug_aranges
+                0x00000240       0x20 ../stage4_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_ioctl.o)
+ .debug_aranges
+                0x00000260       0x20 ../stage4_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_read.o)
+ .debug_aranges
+                0x00000280       0x20 ../stage4_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_write.o)
+ .debug_aranges
+                0x000002a0       0x20 ../stage4_bsp/\libhal_bsp.a(altera_avalon_timer_sc.o)
+ .debug_aranges
+                0x000002c0       0x20 ../stage4_bsp/\libhal_bsp.a(alt_alarm_start.o)
+ .debug_aranges
+                0x000002e0       0x20 ../stage4_bsp/\libhal_bsp.a(alt_close.o)
+ .debug_aranges
+                0x00000300       0x20 ../stage4_bsp/\libhal_bsp.a(alt_dcache_flush_all.o)
+ .debug_aranges
+                0x00000320       0x20 ../stage4_bsp/\libhal_bsp.a(alt_dev.o)
+ .debug_aranges
+                0x00000340       0x20 ../stage4_bsp/\libhal_bsp.a(alt_dev_llist_insert.o)
+ .debug_aranges
+                0x00000360       0x20 ../stage4_bsp/\libhal_bsp.a(alt_do_ctors.o)
+ .debug_aranges
+                0x00000380       0x20 ../stage4_bsp/\libhal_bsp.a(alt_do_dtors.o)
+ .debug_aranges
+                0x000003a0       0x18 ../stage4_bsp/\libhal_bsp.a(alt_errno.o)
+ .debug_aranges
+                0x000003b8       0x20 ../stage4_bsp/\libhal_bsp.a(alt_icache_flush_all.o)
+ .debug_aranges
+                0x000003d8       0x20 ../stage4_bsp/\libhal_bsp.a(alt_iic.o)
+ .debug_aranges
+                0x000003f8       0x20 ../stage4_bsp/\libhal_bsp.a(alt_iic_isr_register.o)
+ .debug_aranges
+                0x00000418       0x20 ../stage4_bsp/\libhal_bsp.a(alt_io_redirect.o)
+ .debug_aranges
+                0x00000438       0x30 ../stage4_bsp/\libhal_bsp.a(alt_irq_entry.o)
+ .debug_aranges
+                0x00000468       0x20 ../stage4_bsp/\libhal_bsp.a(alt_irq_handler.o)
+ .debug_aranges
+                0x00000488       0x18 ../stage4_bsp/\libhal_bsp.a(alt_irq_vars.o)
+ .debug_aranges
+                0x000004a0       0x20 ../stage4_bsp/\libhal_bsp.a(alt_open.o)
+ .debug_aranges
+                0x000004c0       0x20 ../stage4_bsp/\libhal_bsp.a(alt_release_fd.o)
+ .debug_aranges
+                0x000004e0       0x20 ../stage4_bsp/\libhal_bsp.a(altera_nios2_qsys_irq.o)
+ .debug_aranges
+                0x00000500       0x38 ../stage4_bsp/\libhal_bsp.a(alt_exception_entry.o)
+ .debug_aranges
+                0x00000538       0x20 ../stage4_bsp/\libhal_bsp.a(alt_find_dev.o)
+ .debug_aranges
+                0x00000558       0x20 ../stage4_bsp/\libhal_bsp.a(alt_find_file.o)
+ .debug_aranges
+                0x00000578       0x20 ../stage4_bsp/\libhal_bsp.a(alt_get_fd.o)
+ .debug_aranges
+                0x00000598       0x20 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-atexit.o)
+ .debug_aranges
+                0x000005b8       0x20 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-exit.o)
+ .debug_aranges
+                0x000005d8       0x20 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fputs.o)
+ .debug_aranges
+                0x000005f8       0x20 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fvwrite.o)
+ .debug_aranges
+                0x00000618       0x18 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-impure.o)
+ .debug_aranges
+                0x00000630       0x18 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-int_errno.o)
+ .debug_aranges
+                0x00000648       0x20 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-mallocr.o)
+ .debug_aranges
+                0x00000668       0x20 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-memchr.o)
+ .debug_aranges
+                0x00000688       0x20 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-memcmp.o)
+ .debug_aranges
+                0x000006a8       0x20 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-memcpy.o)
+ .debug_aranges
+                0x000006c8       0x20 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-memmove.o)
+ .debug_aranges
+                0x000006e8       0x20 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-reallocr.o)
+ .debug_aranges
+                0x00000708       0x20 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-sbrkr.o)
+ .debug_aranges
+                0x00000728       0x20 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-strlen.o)
+ .debug_aranges
+                0x00000748       0x20 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-wsetup.o)
+ .debug_aranges
+                0x00000768       0x20 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-__atexit.o)
+ .debug_aranges
+                0x00000788       0x20 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-__call_atexit.o)
+ .debug_aranges
+                0x000007a8       0x20 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fflush.o)
+ .debug_aranges
+                0x000007c8       0x20 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-findfp.o)
+ .debug_aranges
+                0x000007e8       0x20 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-freer.o)
+ .debug_aranges
+                0x00000808       0x20 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fwalk.o)
+ .debug_aranges
+                0x00000828       0x20 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-makebuf.o)
+ .debug_aranges
+                0x00000848       0x20 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-memset.o)
+ .debug_aranges
+                0x00000868       0x20 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-stdio.o)
+ .debug_aranges
+                0x00000888       0x20 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-writer.o)
+ .debug_aranges
+                0x000008a8       0x20 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-closer.o)
+ .debug_aranges
+                0x000008c8       0x20 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fclose.o)
+ .debug_aranges
+                0x000008e8       0x20 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fstatr.o)
+ .debug_aranges
+                0x00000908       0x20 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-isattyr.o)
+ .debug_aranges
+                0x00000928       0x20 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-lseekr.o)
+ .debug_aranges
+                0x00000948       0x20 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-readr.o)
+ .debug_aranges
+                0x00000968       0x20 ../stage4_bsp/\libhal_bsp.a(alt_exit.o)
+ .debug_aranges
+                0x00000988       0x20 ../stage4_bsp/\libhal_bsp.a(alt_fstat.o)
+ .debug_aranges
+                0x000009a8       0x20 ../stage4_bsp/\libhal_bsp.a(alt_isatty.o)
+ .debug_aranges
+                0x000009c8       0x20 ../stage4_bsp/\libhal_bsp.a(alt_lseek.o)
+ .debug_aranges
+                0x000009e8       0x20 ../stage4_bsp/\libhal_bsp.a(alt_malloc_lock.o)
+ .debug_aranges
+                0x00000a08       0x20 ../stage4_bsp/\libhal_bsp.a(alt_read.o)
+ .debug_aranges
+                0x00000a28       0x20 ../stage4_bsp/\libhal_bsp.a(alt_sbrk.o)
+ .debug_aranges
+                0x00000a48       0x20 ../stage4_bsp/\libhal_bsp.a(alt_write.o)
+
+.debug_pubnames
+ *(.debug_pubnames)
+
+.debug_info     0x00000000    0x1a59d
+ *(.debug_info .gnu.linkonce.wi.*)
+ .debug_info    0x00000000       0x6e ../stage4_bsp//obj/HAL/src/crt0.o
+ .debug_info    0x0000006e      0x793 obj/default/src/common/fifo_driver/fifo_avalon.o
+ .debug_info    0x00000801      0x1da obj/default/src/common/fifo_map.o
+ .debug_info    0x000009db      0x4f8 obj/default/src/common/perf.o
+ .debug_info    0x00000ed3      0x2e9 obj/default/src/common/stage_debug.o
+ .debug_info    0x000011bc      0x7ab obj/default/src/src/main.o
+ .debug_info    0x00001967      0x1eb c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/mno-hw-mul\libgcc.a(_muldi3.o)
+ .debug_info    0x00001b52      0x71c c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/mno-hw-mul\libgcc.a(_udivdi3.o)
+ .debug_info    0x0000226e      0x289 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/mno-hw-mul\libgcc.a(lib2-divmod.o)
+ .debug_info    0x000024f7       0xb8 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/mno-hw-mul\libgcc.a(lib2-mul.o)
+ .debug_info    0x000025af       0xac c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/mno-hw-mul\libgcc.a(_clz.o)
+ .debug_info    0x0000265b      0x135 ../stage4_bsp/\libhal_bsp.a(alt_load.o)
+ .debug_info    0x00002790      0x139 ../stage4_bsp/\libhal_bsp.a(alt_main.o)
+ .debug_info    0x000028c9      0x93f ../stage4_bsp/\libhal_bsp.a(alt_putstr.o)
+ .debug_info    0x00003208      0x2b1 ../stage4_bsp/\libhal_bsp.a(alt_tick.o)
+ .debug_info    0x000034b9      0x539 ../stage4_bsp/\libhal_bsp.a(alt_sys_init.o)
+ .debug_info    0x000039f2      0x58a ../stage4_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_fd.o)
+ .debug_info    0x00003f7c      0x3d8 ../stage4_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_init.o)
+ .debug_info    0x00004354      0x2a9 ../stage4_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_ioctl.o)
+ .debug_info    0x000045fd      0x371 ../stage4_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_read.o)
+ .debug_info    0x0000496e      0x36c ../stage4_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_write.o)
+ .debug_info    0x00004cda      0x235 ../stage4_bsp/\libhal_bsp.a(altera_avalon_timer_sc.o)
+ .debug_info    0x00004f0f      0x2e4 ../stage4_bsp/\libhal_bsp.a(alt_alarm_start.o)
+ .debug_info    0x000051f3      0x350 ../stage4_bsp/\libhal_bsp.a(alt_close.o)
+ .debug_info    0x00005543       0x90 ../stage4_bsp/\libhal_bsp.a(alt_dcache_flush_all.o)
+ .debug_info    0x000055d3      0x4e3 ../stage4_bsp/\libhal_bsp.a(alt_dev.o)
+ .debug_info    0x00005ab6      0x1b9 ../stage4_bsp/\libhal_bsp.a(alt_dev_llist_insert.o)
+ .debug_info    0x00005c6f       0x8d ../stage4_bsp/\libhal_bsp.a(alt_do_ctors.o)
+ .debug_info    0x00005cfc       0x8d ../stage4_bsp/\libhal_bsp.a(alt_do_dtors.o)
+ .debug_info    0x00005d89       0xa3 ../stage4_bsp/\libhal_bsp.a(alt_errno.o)
+ .debug_info    0x00005e2c       0x90 ../stage4_bsp/\libhal_bsp.a(alt_icache_flush_all.o)
+ .debug_info    0x00005ebc      0x364 ../stage4_bsp/\libhal_bsp.a(alt_iic.o)
+ .debug_info    0x00006220      0x1f6 ../stage4_bsp/\libhal_bsp.a(alt_iic_isr_register.o)
+ .debug_info    0x00006416      0x4f0 ../stage4_bsp/\libhal_bsp.a(alt_io_redirect.o)
+ .debug_info    0x00006906       0x77 ../stage4_bsp/\libhal_bsp.a(alt_irq_entry.o)
+ .debug_info    0x0000697d      0x190 ../stage4_bsp/\libhal_bsp.a(alt_irq_handler.o)
+ .debug_info    0x00006b0d       0x8a ../stage4_bsp/\libhal_bsp.a(alt_irq_vars.o)
+ .debug_info    0x00006b97      0x3f0 ../stage4_bsp/\libhal_bsp.a(alt_open.o)
+ .debug_info    0x00006f87      0x2dd ../stage4_bsp/\libhal_bsp.a(alt_release_fd.o)
+ .debug_info    0x00007264       0x90 ../stage4_bsp/\libhal_bsp.a(altera_nios2_qsys_irq.o)
+ .debug_info    0x000072f4       0x7d ../stage4_bsp/\libhal_bsp.a(alt_exception_entry.o)
+ .debug_info    0x00007371      0x30d ../stage4_bsp/\libhal_bsp.a(alt_find_dev.o)
+ .debug_info    0x0000767e      0x30c ../stage4_bsp/\libhal_bsp.a(alt_find_file.o)
+ .debug_info    0x0000798a      0x339 ../stage4_bsp/\libhal_bsp.a(alt_get_fd.o)
+ .debug_info    0x00007cc3      0x1e6 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-atexit.o)
+ .debug_info    0x00007ea9      0x993 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-exit.o)
+ .debug_info    0x0000883c      0xaf9 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fputs.o)
+ .debug_info    0x00009335      0xd05 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fvwrite.o)
+ .debug_info    0x0000a03a      0x938 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-impure.o)
+ .debug_info    0x0000a972       0x84 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-int_errno.o)
+ .debug_info    0x0000a9f6      0xe44 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-mallocr.o)
+ .debug_info    0x0000b83a      0x13e c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-memchr.o)
+ .debug_info    0x0000b978      0x117 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-memcmp.o)
+ .debug_info    0x0000ba8f      0x10f c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-memcpy.o)
+ .debug_info    0x0000bb9e      0x147 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-memmove.o)
+ .debug_info    0x0000bce5      0xd8e c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-reallocr.o)
+ .debug_info    0x0000ca73      0x9a3 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-sbrkr.o)
+ .debug_info    0x0000d416       0xdf c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-strlen.o)
+ .debug_info    0x0000d4f5      0x9d4 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-wsetup.o)
+ .debug_info    0x0000dec9      0x9f9 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-__atexit.o)
+ .debug_info    0x0000e8c2      0xa07 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-__call_atexit.o)
+ .debug_info    0x0000f2c9      0xad0 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fflush.o)
+ .debug_info    0x0000fd99      0xd6e c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-findfp.o)
+ .debug_info    0x00010b07      0xcf9 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-freer.o)
+ .debug_info    0x00011800      0xb72 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fwalk.o)
+ .debug_info    0x00012372      0xbc2 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-makebuf.o)
+ .debug_info    0x00012f34      0x117 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-memset.o)
+ .debug_info    0x0001304b      0xbfd c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-stdio.o)
+ .debug_info    0x00013c48      0x9d2 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-writer.o)
+ .debug_info    0x0001461a      0x97f c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-closer.o)
+ .debug_info    0x00014f99      0xa97 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fclose.o)
+ .debug_info    0x00015a30      0xb2f c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fstatr.o)
+ .debug_info    0x0001655f      0x97f c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-isattyr.o)
+ .debug_info    0x00016ede      0x9cb c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-lseekr.o)
+ .debug_info    0x000178a9      0x9cb c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-readr.o)
+ .debug_info    0x00018274       0xec ../stage4_bsp/\libhal_bsp.a(alt_exit.o)
+ .debug_info    0x00018360      0x4d8 ../stage4_bsp/\libhal_bsp.a(alt_fstat.o)
+ .debug_info    0x00018838      0x4db ../stage4_bsp/\libhal_bsp.a(alt_isatty.o)
+ .debug_info    0x00018d13      0x381 ../stage4_bsp/\libhal_bsp.a(alt_lseek.o)
+ .debug_info    0x00019094      0x950 ../stage4_bsp/\libhal_bsp.a(alt_malloc_lock.o)
+ .debug_info    0x000199e4      0x500 ../stage4_bsp/\libhal_bsp.a(alt_read.o)
+ .debug_info    0x00019ee4      0x1b2 ../stage4_bsp/\libhal_bsp.a(alt_sbrk.o)
+ .debug_info    0x0001a096      0x507 ../stage4_bsp/\libhal_bsp.a(alt_write.o)
+
+.debug_abbrev   0x00000000     0x684d
+ *(.debug_abbrev)
+ .debug_abbrev  0x00000000       0x12 ../stage4_bsp//obj/HAL/src/crt0.o
+ .debug_abbrev  0x00000012      0x27f obj/default/src/common/fifo_driver/fifo_avalon.o
+ .debug_abbrev  0x00000291       0x60 obj/default/src/common/fifo_map.o
+ .debug_abbrev  0x000002f1      0x1eb obj/default/src/common/perf.o
+ .debug_abbrev  0x000004dc      0x152 obj/default/src/common/stage_debug.o
+ .debug_abbrev  0x0000062e      0x247 obj/default/src/src/main.o
+ .debug_abbrev  0x00000875       0xe0 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/mno-hw-mul\libgcc.a(_muldi3.o)
+ .debug_abbrev  0x00000955      0x170 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/mno-hw-mul\libgcc.a(_udivdi3.o)
+ .debug_abbrev  0x00000ac5      0x112 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/mno-hw-mul\libgcc.a(lib2-divmod.o)
+ .debug_abbrev  0x00000bd7       0x6f c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/mno-hw-mul\libgcc.a(lib2-mul.o)
+ .debug_abbrev  0x00000c46       0x5d c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/mno-hw-mul\libgcc.a(_clz.o)
+ .debug_abbrev  0x00000ca3       0x9d ../stage4_bsp/\libhal_bsp.a(alt_load.o)
+ .debug_abbrev  0x00000d40       0xba ../stage4_bsp/\libhal_bsp.a(alt_main.o)
+ .debug_abbrev  0x00000dfa      0x182 ../stage4_bsp/\libhal_bsp.a(alt_putstr.o)
+ .debug_abbrev  0x00000f7c      0x15a ../stage4_bsp/\libhal_bsp.a(alt_tick.o)
+ .debug_abbrev  0x000010d6      0x176 ../stage4_bsp/\libhal_bsp.a(alt_sys_init.o)
+ .debug_abbrev  0x0000124c      0x118 ../stage4_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_fd.o)
+ .debug_abbrev  0x00001364      0x18f ../stage4_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_init.o)
+ .debug_abbrev  0x000014f3      0x102 ../stage4_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_ioctl.o)
+ .debug_abbrev  0x000015f5      0x19b ../stage4_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_read.o)
+ .debug_abbrev  0x00001790      0x199 ../stage4_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_write.o)
+ .debug_abbrev  0x00001929      0x155 ../stage4_bsp/\libhal_bsp.a(altera_avalon_timer_sc.o)
+ .debug_abbrev  0x00001a7e      0x162 ../stage4_bsp/\libhal_bsp.a(alt_alarm_start.o)
+ .debug_abbrev  0x00001be0      0x11f ../stage4_bsp/\libhal_bsp.a(alt_close.o)
+ .debug_abbrev  0x00001cff       0x42 ../stage4_bsp/\libhal_bsp.a(alt_dcache_flush_all.o)
+ .debug_abbrev  0x00001d41       0xd9 ../stage4_bsp/\libhal_bsp.a(alt_dev.o)
+ .debug_abbrev  0x00001e1a      0x114 ../stage4_bsp/\libhal_bsp.a(alt_dev_llist_insert.o)
+ .debug_abbrev  0x00001f2e       0x79 ../stage4_bsp/\libhal_bsp.a(alt_do_ctors.o)
+ .debug_abbrev  0x00001fa7       0x79 ../stage4_bsp/\libhal_bsp.a(alt_do_dtors.o)
+ .debug_abbrev  0x00002020       0x5a ../stage4_bsp/\libhal_bsp.a(alt_errno.o)
+ .debug_abbrev  0x0000207a       0x42 ../stage4_bsp/\libhal_bsp.a(alt_icache_flush_all.o)
+ .debug_abbrev  0x000020bc      0x16a ../stage4_bsp/\libhal_bsp.a(alt_iic.o)
+ .debug_abbrev  0x00002226      0x169 ../stage4_bsp/\libhal_bsp.a(alt_iic_isr_register.o)
+ .debug_abbrev  0x0000238f      0x114 ../stage4_bsp/\libhal_bsp.a(alt_io_redirect.o)
+ .debug_abbrev  0x000024a3       0x12 ../stage4_bsp/\libhal_bsp.a(alt_irq_entry.o)
+ .debug_abbrev  0x000024b5      0x124 ../stage4_bsp/\libhal_bsp.a(alt_irq_handler.o)
+ .debug_abbrev  0x000025d9       0x40 ../stage4_bsp/\libhal_bsp.a(alt_irq_vars.o)
+ .debug_abbrev  0x00002619      0x148 ../stage4_bsp/\libhal_bsp.a(alt_open.o)
+ .debug_abbrev  0x00002761       0xde ../stage4_bsp/\libhal_bsp.a(alt_release_fd.o)
+ .debug_abbrev  0x0000283f       0x42 ../stage4_bsp/\libhal_bsp.a(altera_nios2_qsys_irq.o)
+ .debug_abbrev  0x00002881       0x12 ../stage4_bsp/\libhal_bsp.a(alt_exception_entry.o)
+ .debug_abbrev  0x00002893       0xf0 ../stage4_bsp/\libhal_bsp.a(alt_find_dev.o)
+ .debug_abbrev  0x00002983       0xf0 ../stage4_bsp/\libhal_bsp.a(alt_find_file.o)
+ .debug_abbrev  0x00002a73      0x10d ../stage4_bsp/\libhal_bsp.a(alt_get_fd.o)
+ .debug_abbrev  0x00002b80      0x106 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-atexit.o)
+ .debug_abbrev  0x00002c86      0x1c8 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-exit.o)
+ .debug_abbrev  0x00002e4e      0x21b c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fputs.o)
+ .debug_abbrev  0x00003069      0x234 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fvwrite.o)
+ .debug_abbrev  0x0000329d      0x162 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-impure.o)
+ .debug_abbrev  0x000033ff       0x37 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-int_errno.o)
+ .debug_abbrev  0x00003436      0x284 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-mallocr.o)
+ .debug_abbrev  0x000036ba       0xab c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-memchr.o)
+ .debug_abbrev  0x00003765       0x7f c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-memcmp.o)
+ .debug_abbrev  0x000037e4       0x9c c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-memcpy.o)
+ .debug_abbrev  0x00003880       0x9c c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-memmove.o)
+ .debug_abbrev  0x0000391c      0x242 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-reallocr.o)
+ .debug_abbrev  0x00003b5e      0x1df c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-sbrkr.o)
+ .debug_abbrev  0x00003d3d       0x90 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-strlen.o)
+ .debug_abbrev  0x00003dcd      0x1d5 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-wsetup.o)
+ .debug_abbrev  0x00003fa2      0x211 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-__atexit.o)
+ .debug_abbrev  0x000041b3      0x203 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-__call_atexit.o)
+ .debug_abbrev  0x000043b6      0x259 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fflush.o)
+ .debug_abbrev  0x0000460f      0x333 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-findfp.o)
+ .debug_abbrev  0x00004942      0x25d c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-freer.o)
+ .debug_abbrev  0x00004b9f      0x224 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fwalk.o)
+ .debug_abbrev  0x00004dc3      0x1e8 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-makebuf.o)
+ .debug_abbrev  0x00004fab       0xac c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-memset.o)
+ .debug_abbrev  0x00005057      0x226 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-stdio.o)
+ .debug_abbrev  0x0000527d      0x1c0 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-writer.o)
+ .debug_abbrev  0x0000543d      0x1bb c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-closer.o)
+ .debug_abbrev  0x000055f8      0x24e c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fclose.o)
+ .debug_abbrev  0x00005846      0x1ca c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fstatr.o)
+ .debug_abbrev  0x00005a10      0x1bb c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-isattyr.o)
+ .debug_abbrev  0x00005bcb      0x1ca c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-lseekr.o)
+ .debug_abbrev  0x00005d95      0x1bb c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-readr.o)
+ .debug_abbrev  0x00005f50       0xa6 ../stage4_bsp/\libhal_bsp.a(alt_exit.o)
+ .debug_abbrev  0x00005ff6      0x11f ../stage4_bsp/\libhal_bsp.a(alt_fstat.o)
+ .debug_abbrev  0x00006115      0x11f ../stage4_bsp/\libhal_bsp.a(alt_isatty.o)
+ .debug_abbrev  0x00006234      0x11f ../stage4_bsp/\libhal_bsp.a(alt_lseek.o)
+ .debug_abbrev  0x00006353      0x187 ../stage4_bsp/\libhal_bsp.a(alt_malloc_lock.o)
+ .debug_abbrev  0x000064da      0x12e ../stage4_bsp/\libhal_bsp.a(alt_read.o)
+ .debug_abbrev  0x00006608      0x112 ../stage4_bsp/\libhal_bsp.a(alt_sbrk.o)
+ .debug_abbrev  0x0000671a      0x133 ../stage4_bsp/\libhal_bsp.a(alt_write.o)
+
+.debug_line     0x00000000     0x79ed
+ *(.debug_line)
+ .debug_line    0x00000000       0x66 ../stage4_bsp//obj/HAL/src/crt0.o
+ .debug_line    0x00000066      0x217 obj/default/src/common/fifo_driver/fifo_avalon.o
+ .debug_line    0x0000027d       0xbc obj/default/src/common/fifo_map.o
+ .debug_line    0x00000339      0x21a obj/default/src/common/perf.o
+ .debug_line    0x00000553      0x11b obj/default/src/common/stage_debug.o
+ .debug_line    0x0000066e      0x3ca obj/default/src/src/main.o
+ .debug_line    0x00000a38       0xa2 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/mno-hw-mul\libgcc.a(_muldi3.o)
+ .debug_line    0x00000ada      0x11c c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/mno-hw-mul\libgcc.a(_udivdi3.o)
+ .debug_line    0x00000bf6       0xd6 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/mno-hw-mul\libgcc.a(lib2-divmod.o)
+ .debug_line    0x00000ccc       0x80 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/mno-hw-mul\libgcc.a(lib2-mul.o)
+ .debug_line    0x00000d4c       0x56 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/mno-hw-mul\libgcc.a(_clz.o)
+ .debug_line    0x00000da2       0x92 ../stage4_bsp/\libhal_bsp.a(alt_load.o)
+ .debug_line    0x00000e34       0xa4 ../stage4_bsp/\libhal_bsp.a(alt_main.o)
+ .debug_line    0x00000ed8      0x13b ../stage4_bsp/\libhal_bsp.a(alt_putstr.o)
+ .debug_line    0x00001013      0x102 ../stage4_bsp/\libhal_bsp.a(alt_tick.o)
+ .debug_line    0x00001115      0x155 ../stage4_bsp/\libhal_bsp.a(alt_sys_init.o)
+ .debug_line    0x0000126a      0x131 ../stage4_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_fd.o)
+ .debug_line    0x0000139b      0x199 ../stage4_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_init.o)
+ .debug_line    0x00001534      0x129 ../stage4_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_ioctl.o)
+ .debug_line    0x0000165d      0x174 ../stage4_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_read.o)
+ .debug_line    0x000017d1      0x173 ../stage4_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_write.o)
+ .debug_line    0x00001944       0xfd ../stage4_bsp/\libhal_bsp.a(altera_avalon_timer_sc.o)
+ .debug_line    0x00001a41       0xfa ../stage4_bsp/\libhal_bsp.a(alt_alarm_start.o)
+ .debug_line    0x00001b3b      0x186 ../stage4_bsp/\libhal_bsp.a(alt_close.o)
+ .debug_line    0x00001cc1       0x51 ../stage4_bsp/\libhal_bsp.a(alt_dcache_flush_all.o)
+ .debug_line    0x00001d12      0x119 ../stage4_bsp/\libhal_bsp.a(alt_dev.o)
+ .debug_line    0x00001e2b       0xd0 ../stage4_bsp/\libhal_bsp.a(alt_dev_llist_insert.o)
+ .debug_line    0x00001efb       0x59 ../stage4_bsp/\libhal_bsp.a(alt_do_ctors.o)
+ .debug_line    0x00001f54       0x59 ../stage4_bsp/\libhal_bsp.a(alt_do_dtors.o)
+ .debug_line    0x00001fad       0x51 ../stage4_bsp/\libhal_bsp.a(alt_errno.o)
+ .debug_line    0x00001ffe       0x4f ../stage4_bsp/\libhal_bsp.a(alt_icache_flush_all.o)
+ .debug_line    0x0000204d       0xed ../stage4_bsp/\libhal_bsp.a(alt_iic.o)
+ .debug_line    0x0000213a       0xdb ../stage4_bsp/\libhal_bsp.a(alt_iic_isr_register.o)
+ .debug_line    0x00002215      0x156 ../stage4_bsp/\libhal_bsp.a(alt_io_redirect.o)
+ .debug_line    0x0000236b       0x6b ../stage4_bsp/\libhal_bsp.a(alt_irq_entry.o)
+ .debug_line    0x000023d6       0xae ../stage4_bsp/\libhal_bsp.a(alt_irq_handler.o)
+ .debug_line    0x00002484       0x50 ../stage4_bsp/\libhal_bsp.a(alt_irq_vars.o)
+ .debug_line    0x000024d4      0x128 ../stage4_bsp/\libhal_bsp.a(alt_open.o)
+ .debug_line    0x000025fc       0xb0 ../stage4_bsp/\libhal_bsp.a(alt_release_fd.o)
+ .debug_line    0x000026ac       0x51 ../stage4_bsp/\libhal_bsp.a(altera_nios2_qsys_irq.o)
+ .debug_line    0x000026fd       0xab ../stage4_bsp/\libhal_bsp.a(alt_exception_entry.o)
+ .debug_line    0x000027a8       0xb9 ../stage4_bsp/\libhal_bsp.a(alt_find_dev.o)
+ .debug_line    0x00002861       0xd5 ../stage4_bsp/\libhal_bsp.a(alt_find_file.o)
+ .debug_line    0x00002936       0xd4 ../stage4_bsp/\libhal_bsp.a(alt_get_fd.o)
+ .debug_line    0x00002a0a      0x170 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-atexit.o)
+ .debug_line    0x00002b7a      0x21c c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-exit.o)
+ .debug_line    0x00002d96      0x23f c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fputs.o)
+ .debug_line    0x00002fd5      0x363 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fvwrite.o)
+ .debug_line    0x00003338      0x176 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-impure.o)
+ .debug_line    0x000034ae       0x60 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-int_errno.o)
+ .debug_line    0x0000350e      0x424 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-mallocr.o)
+ .debug_line    0x00003932      0x1f4 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-memchr.o)
+ .debug_line    0x00003b26      0x190 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-memcmp.o)
+ .debug_line    0x00003cb6      0x144 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-memcpy.o)
+ .debug_line    0x00003dfa      0x1f9 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-memmove.o)
+ .debug_line    0x00003ff3      0x333 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-reallocr.o)
+ .debug_line    0x00004326      0x215 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-sbrkr.o)
+ .debug_line    0x0000453b      0x185 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-strlen.o)
+ .debug_line    0x000046c0      0x26e c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-wsetup.o)
+ .debug_line    0x0000492e      0x253 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-__atexit.o)
+ .debug_line    0x00004b81      0x267 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-__call_atexit.o)
+ .debug_line    0x00004de8      0x29f c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fflush.o)
+ .debug_line    0x00005087      0x2ea c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-findfp.o)
+ .debug_line    0x00005371      0x314 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-freer.o)
+ .debug_line    0x00005685      0x25c c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fwalk.o)
+ .debug_line    0x000058e1      0x296 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-makebuf.o)
+ .debug_line    0x00005b77      0x1f4 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-memset.o)
+ .debug_line    0x00005d6b      0x248 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-stdio.o)
+ .debug_line    0x00005fb3      0x216 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-writer.o)
+ .debug_line    0x000061c9      0x216 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-closer.o)
+ .debug_line    0x000063df      0x269 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fclose.o)
+ .debug_line    0x00006648      0x21f c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fstatr.o)
+ .debug_line    0x00006867      0x217 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-isattyr.o)
+ .debug_line    0x00006a7e      0x221 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-lseekr.o)
+ .debug_line    0x00006c9f      0x215 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-readr.o)
+ .debug_line    0x00006eb4       0x71 ../stage4_bsp/\libhal_bsp.a(alt_exit.o)
+ .debug_line    0x00006f25      0x180 ../stage4_bsp/\libhal_bsp.a(alt_fstat.o)
+ .debug_line    0x000070a5      0x180 ../stage4_bsp/\libhal_bsp.a(alt_isatty.o)
+ .debug_line    0x00007225      0x184 ../stage4_bsp/\libhal_bsp.a(alt_lseek.o)
+ .debug_line    0x000073a9      0x13f ../stage4_bsp/\libhal_bsp.a(alt_malloc_lock.o)
+ .debug_line    0x000074e8      0x1f9 ../stage4_bsp/\libhal_bsp.a(alt_read.o)
+ .debug_line    0x000076e1      0x114 ../stage4_bsp/\libhal_bsp.a(alt_sbrk.o)
+ .debug_line    0x000077f5      0x1f8 ../stage4_bsp/\libhal_bsp.a(alt_write.o)
+
+.debug_frame    0x00000000     0x132c
+ *(.debug_frame)
+ .debug_frame   0x00000000      0x104 obj/default/src/common/fifo_driver/fifo_avalon.o
+ .debug_frame   0x00000104       0xb8 obj/default/src/common/perf.o
+ .debug_frame   0x000001bc       0x64 obj/default/src/common/stage_debug.o
+ .debug_frame   0x00000220       0x48 obj/default/src/src/main.o
+ .debug_frame   0x00000268       0x3c c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/mno-hw-mul\libgcc.a(_muldi3.o)
+ .debug_frame   0x000002a4       0x38 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/mno-hw-mul\libgcc.a(_udivdi3.o)
+ .debug_frame   0x000002dc       0x70 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/mno-hw-mul\libgcc.a(lib2-divmod.o)
+ .debug_frame   0x0000034c       0x20 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/mno-hw-mul\libgcc.a(lib2-mul.o)
+ .debug_frame   0x0000036c       0x48 ../stage4_bsp/\libhal_bsp.a(alt_load.o)
+ .debug_frame   0x000003b4       0x2c ../stage4_bsp/\libhal_bsp.a(alt_main.o)
+ .debug_frame   0x000003e0       0x2c ../stage4_bsp/\libhal_bsp.a(alt_putstr.o)
+ .debug_frame   0x0000040c       0x48 ../stage4_bsp/\libhal_bsp.a(alt_tick.o)
+ .debug_frame   0x00000454       0x64 ../stage4_bsp/\libhal_bsp.a(alt_sys_init.o)
+ .debug_frame   0x000004b8       0x80 ../stage4_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_fd.o)
+ .debug_frame   0x00000538       0x80 ../stage4_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_init.o)
+ .debug_frame   0x000005b8       0x2c ../stage4_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_ioctl.o)
+ .debug_frame   0x000005e4       0x2c ../stage4_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_read.o)
+ .debug_frame   0x00000610       0x2c ../stage4_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_write.o)
+ .debug_frame   0x0000063c       0x48 ../stage4_bsp/\libhal_bsp.a(altera_avalon_timer_sc.o)
+ .debug_frame   0x00000684       0x2c ../stage4_bsp/\libhal_bsp.a(alt_alarm_start.o)
+ .debug_frame   0x000006b0       0x48 ../stage4_bsp/\libhal_bsp.a(alt_close.o)
+ .debug_frame   0x000006f8       0x2c ../stage4_bsp/\libhal_bsp.a(alt_dcache_flush_all.o)
+ .debug_frame   0x00000724       0x2c ../stage4_bsp/\libhal_bsp.a(alt_dev.o)
+ .debug_frame   0x00000750       0x48 ../stage4_bsp/\libhal_bsp.a(alt_dev_llist_insert.o)
+ .debug_frame   0x00000798       0x2c ../stage4_bsp/\libhal_bsp.a(alt_do_ctors.o)
+ .debug_frame   0x000007c4       0x2c ../stage4_bsp/\libhal_bsp.a(alt_do_dtors.o)
+ .debug_frame   0x000007f0       0x2c ../stage4_bsp/\libhal_bsp.a(alt_icache_flush_all.o)
+ .debug_frame   0x0000081c       0x80 ../stage4_bsp/\libhal_bsp.a(alt_iic.o)
+ .debug_frame   0x0000089c       0x2c ../stage4_bsp/\libhal_bsp.a(alt_iic_isr_register.o)
+ .debug_frame   0x000008c8       0x4c ../stage4_bsp/\libhal_bsp.a(alt_io_redirect.o)
+ .debug_frame   0x00000914       0x2c ../stage4_bsp/\libhal_bsp.a(alt_irq_handler.o)
+ .debug_frame   0x00000940       0x68 ../stage4_bsp/\libhal_bsp.a(alt_open.o)
+ .debug_frame   0x000009a8       0x30 ../stage4_bsp/\libhal_bsp.a(alt_release_fd.o)
+ .debug_frame   0x000009d8       0x2c ../stage4_bsp/\libhal_bsp.a(altera_nios2_qsys_irq.o)
+ .debug_frame   0x00000a04       0x2c ../stage4_bsp/\libhal_bsp.a(alt_find_dev.o)
+ .debug_frame   0x00000a30       0x2c ../stage4_bsp/\libhal_bsp.a(alt_find_file.o)
+ .debug_frame   0x00000a5c       0x30 ../stage4_bsp/\libhal_bsp.a(alt_get_fd.o)
+ .debug_frame   0x00000a8c       0x20 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-atexit.o)
+ .debug_frame   0x00000aac       0x28 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-exit.o)
+ .debug_frame   0x00000ad4       0x3c c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fputs.o)
+ .debug_frame   0x00000b10       0x38 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fvwrite.o)
+ .debug_frame   0x00000b48       0x38 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-mallocr.o)
+ .debug_frame   0x00000b80       0x20 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-memchr.o)
+ .debug_frame   0x00000ba0       0x20 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-memcmp.o)
+ .debug_frame   0x00000bc0       0x30 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-memcpy.o)
+ .debug_frame   0x00000bf0       0x30 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-memmove.o)
+ .debug_frame   0x00000c20       0x38 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-reallocr.o)
+ .debug_frame   0x00000c58       0x2c c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-sbrkr.o)
+ .debug_frame   0x00000c84       0x20 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-strlen.o)
+ .debug_frame   0x00000ca4       0x2c c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-wsetup.o)
+ .debug_frame   0x00000cd0       0x2c c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-__atexit.o)
+ .debug_frame   0x00000cfc       0x38 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-__call_atexit.o)
+ .debug_frame   0x00000d34       0x40 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fflush.o)
+ .debug_frame   0x00000d74      0x100 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-findfp.o)
+ .debug_frame   0x00000e74       0x4c c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-freer.o)
+ .debug_frame   0x00000ec0       0x5c c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fwalk.o)
+ .debug_frame   0x00000f1c       0x2c c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-makebuf.o)
+ .debug_frame   0x00000f48       0x20 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-memset.o)
+ .debug_frame   0x00000f68       0x78 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-stdio.o)
+ .debug_frame   0x00000fe0       0x2c c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-writer.o)
+ .debug_frame   0x0000100c       0x2c c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-closer.o)
+ .debug_frame   0x00001038       0x3c c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fclose.o)
+ .debug_frame   0x00001074       0x2c c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fstatr.o)
+ .debug_frame   0x000010a0       0x2c c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-isattyr.o)
+ .debug_frame   0x000010cc       0x2c c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-lseekr.o)
+ .debug_frame   0x000010f8       0x2c c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-readr.o)
+ .debug_frame   0x00001124       0x2c ../stage4_bsp/\libhal_bsp.a(alt_exit.o)
+ .debug_frame   0x00001150       0x48 ../stage4_bsp/\libhal_bsp.a(alt_fstat.o)
+ .debug_frame   0x00001198       0x48 ../stage4_bsp/\libhal_bsp.a(alt_isatty.o)
+ .debug_frame   0x000011e0       0x48 ../stage4_bsp/\libhal_bsp.a(alt_lseek.o)
+ .debug_frame   0x00001228       0x48 ../stage4_bsp/\libhal_bsp.a(alt_malloc_lock.o)
+ .debug_frame   0x00001270       0x48 ../stage4_bsp/\libhal_bsp.a(alt_read.o)
+ .debug_frame   0x000012b8       0x2c ../stage4_bsp/\libhal_bsp.a(alt_sbrk.o)
+ .debug_frame   0x000012e4       0x48 ../stage4_bsp/\libhal_bsp.a(alt_write.o)
+
+.debug_str      0x00000000     0x2874
+ *(.debug_str)
+ .debug_str     0x00000000      0x2ad obj/default/src/common/fifo_driver/fifo_avalon.o
+                                0x2f8 (size before relaxing)
+ .debug_str     0x000002ad       0xc1 obj/default/src/common/fifo_map.o
+                                0x203 (size before relaxing)
+ .debug_str     0x0000036e      0x120 obj/default/src/common/perf.o
+                                0x254 (size before relaxing)
+ .debug_str     0x0000048e       0xcc obj/default/src/common/stage_debug.o
+                                0x1e7 (size before relaxing)
+ .debug_str     0x0000055a      0x10a obj/default/src/src/main.o
+                                0x2f8 (size before relaxing)
+ .debug_str     0x00000664      0x120 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/mno-hw-mul\libgcc.a(_muldi3.o)
+                                0x1b0 (size before relaxing)
+ .debug_str     0x00000784       0x54 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/mno-hw-mul\libgcc.a(_udivdi3.o)
+                                0x204 (size before relaxing)
+ .debug_str     0x000007d8       0x7f c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/mno-hw-mul\libgcc.a(lib2-divmod.o)
+                                0x169 (size before relaxing)
+ .debug_str     0x00000857       0x40 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/mno-hw-mul\libgcc.a(lib2-mul.o)
+                                0x12a (size before relaxing)
+ .debug_str     0x00000000      0x16e c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/mno-hw-mul\libgcc.a(_clz.o)
+ .debug_str     0x00000897      0x123 ../stage4_bsp/\libhal_bsp.a(alt_load.o)
+                                0x1c9 (size before relaxing)
+ .debug_str     0x000009ba       0x70 ../stage4_bsp/\libhal_bsp.a(alt_main.o)
+                                0x154 (size before relaxing)
+ .debug_str     0x00000a2a      0x34c ../stage4_bsp/\libhal_bsp.a(alt_putstr.o)
+                                0x499 (size before relaxing)
+ .debug_str     0x00000d76       0xb5 ../stage4_bsp/\libhal_bsp.a(alt_tick.o)
+                                0x209 (size before relaxing)
+ .debug_str     0x00000e2b      0x194 ../stage4_bsp/\libhal_bsp.a(alt_sys_init.o)
+                                0x342 (size before relaxing)
+ .debug_str     0x00000fbf       0xb9 ../stage4_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_fd.o)
+                                0x35b (size before relaxing)
+ .debug_str     0x00001078       0xbc ../stage4_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_init.o)
+                                0x2ef (size before relaxing)
+ .debug_str     0x00001134       0x4a ../stage4_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_ioctl.o)
+                                0x24a (size before relaxing)
+ .debug_str     0x0000117e       0x48 ../stage4_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_read.o)
+                                0x29f (size before relaxing)
+ .debug_str     0x000011c6       0x4a ../stage4_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_write.o)
+                                0x2a0 (size before relaxing)
+ .debug_str     0x00001210       0x6d ../stage4_bsp/\libhal_bsp.a(altera_avalon_timer_sc.o)
+                                0x202 (size before relaxing)
+ .debug_str     0x0000127d       0x4a ../stage4_bsp/\libhal_bsp.a(alt_alarm_start.o)
+                                0x235 (size before relaxing)
+ .debug_str     0x000012c7       0x44 ../stage4_bsp/\libhal_bsp.a(alt_close.o)
+                                0x1c2 (size before relaxing)
+ .debug_str     0x0000130b       0x34 ../stage4_bsp/\libhal_bsp.a(alt_dcache_flush_all.o)
+                                0x10c (size before relaxing)
+ .debug_str     0x0000133f      0x120 ../stage4_bsp/\libhal_bsp.a(alt_dev.o)
+                                0x2bc (size before relaxing)
+ .debug_str     0x0000145f       0x34 ../stage4_bsp/\libhal_bsp.a(alt_dev_llist_insert.o)
+                                0x183 (size before relaxing)
+ .debug_str     0x00001493       0x48 ../stage4_bsp/\libhal_bsp.a(alt_do_ctors.o)
+                                 0x93 (size before relaxing)
+ .debug_str     0x000014db       0x4c ../stage4_bsp/\libhal_bsp.a(alt_do_dtors.o)
+                                 0x92 (size before relaxing)
+ .debug_str     0x00001527       0x14 ../stage4_bsp/\libhal_bsp.a(alt_errno.o)
+                                 0xfc (size before relaxing)
+ .debug_str     0x0000153b       0x34 ../stage4_bsp/\libhal_bsp.a(alt_icache_flush_all.o)
+                                0x10c (size before relaxing)
+ .debug_str     0x0000156f       0xc4 ../stage4_bsp/\libhal_bsp.a(alt_iic.o)
+                                0x1f5 (size before relaxing)
+ .debug_str     0x00001633       0x4c ../stage4_bsp/\libhal_bsp.a(alt_iic_isr_register.o)
+                                0x19f (size before relaxing)
+ .debug_str     0x0000167f       0x56 ../stage4_bsp/\libhal_bsp.a(alt_io_redirect.o)
+                                0x2cd (size before relaxing)
+ .debug_str     0x000016d5       0x3a ../stage4_bsp/\libhal_bsp.a(alt_irq_handler.o)
+                                0x14e (size before relaxing)
+ .debug_str     0x0000170f       0x17 ../stage4_bsp/\libhal_bsp.a(alt_irq_vars.o)
+                                 0xfd (size before relaxing)
+ .debug_str     0x00001726       0x29 ../stage4_bsp/\libhal_bsp.a(alt_open.o)
+                                0x202 (size before relaxing)
+ .debug_str     0x0000174f       0x28 ../stage4_bsp/\libhal_bsp.a(alt_release_fd.o)
+                                0x196 (size before relaxing)
+ .debug_str     0x00001777       0x3b ../stage4_bsp/\libhal_bsp.a(altera_nios2_qsys_irq.o)
+                                0x113 (size before relaxing)
+ .debug_str     0x000017b2       0x24 ../stage4_bsp/\libhal_bsp.a(alt_find_dev.o)
+                                0x1a3 (size before relaxing)
+ .debug_str     0x000017d6       0x26 ../stage4_bsp/\libhal_bsp.a(alt_find_file.o)
+                                0x1b1 (size before relaxing)
+ .debug_str     0x000017fc       0x30 ../stage4_bsp/\libhal_bsp.a(alt_get_fd.o)
+                                0x1d3 (size before relaxing)
+ .debug_str     0x0000182c      0x11c c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-atexit.o)
+                                0x21d (size before relaxing)
+ .debug_str     0x00001948       0x60 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-exit.o)
+                                0x53d (size before relaxing)
+ .debug_str     0x000019a8      0x13c c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fputs.o)
+                                0x58e (size before relaxing)
+ .debug_str     0x00001ae4       0xa5 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fvwrite.o)
+                                0x5c6 (size before relaxing)
+ .debug_str     0x00001b89       0xe2 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-impure.o)
+                                0x534 (size before relaxing)
+ .debug_str     0x00001c6b       0x40 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-int_errno.o)
+                                0x17d (size before relaxing)
+ .debug_str     0x00001cab      0x237 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-mallocr.o)
+                                0x743 (size before relaxing)
+ .debug_str     0x00001ee2       0xed c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-memchr.o)
+                                0x1a5 (size before relaxing)
+ .debug_str     0x00001fcf       0x45 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-memcmp.o)
+                                0x184 (size before relaxing)
+ .debug_str     0x00002014       0x65 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-memcpy.o)
+                                0x134 (size before relaxing)
+ .debug_str     0x00002079       0x48 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-memmove.o)
+                                0x1b7 (size before relaxing)
+ .debug_str     0x000020c1       0x4e c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-reallocr.o)
+                                0x615 (size before relaxing)
+ .debug_str     0x0000210f       0x46 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-sbrkr.o)
+                                0x52a (size before relaxing)
+ .debug_str     0x00002155       0x4b c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-strlen.o)
+                                0x197 (size before relaxing)
+ .debug_str     0x000021a0       0x4a c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-wsetup.o)
+                                0x543 (size before relaxing)
+ .debug_str     0x000021ea       0x40 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-__atexit.o)
+                                0x581 (size before relaxing)
+ .debug_str     0x0000222a       0x64 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-__call_atexit.o)
+                                0x55f (size before relaxing)
+ .debug_str     0x0000228e       0x4b c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fflush.o)
+                                0x561 (size before relaxing)
+ .debug_str     0x000022d9      0x104 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-findfp.o)
+                                0x62d (size before relaxing)
+ .debug_str     0x000023dd       0x34 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-freer.o)
+                                0x68d (size before relaxing)
+ .debug_str     0x00002411       0x61 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fwalk.o)
+                                0x575 (size before relaxing)
+ .debug_str     0x00002472       0x5c c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-makebuf.o)
+                                0x63d (size before relaxing)
+ .debug_str     0x000024ce       0x3e c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-memset.o)
+                                0x198 (size before relaxing)
+ .debug_str     0x0000250c       0x91 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-stdio.o)
+                                0x57e (size before relaxing)
+ .debug_str     0x0000259d       0x3d c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-writer.o)
+                                0x52e (size before relaxing)
+ .debug_str     0x000025da       0x3d c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-closer.o)
+                                0x51e (size before relaxing)
+ .debug_str     0x00002617       0x53 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fclose.o)
+                                0x570 (size before relaxing)
+ .debug_str     0x0000266a       0x43 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fstatr.o)
+                                0x611 (size before relaxing)
+ .debug_str     0x000026ad       0x45 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-isattyr.o)
+                                0x521 (size before relaxing)
+ .debug_str     0x000026f2       0x3d c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-lseekr.o)
+                                0x532 (size before relaxing)
+ .debug_str     0x0000272f       0x3c c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-readr.o)
+                                0x52b (size before relaxing)
+ .debug_str     0x0000276b       0x2a ../stage4_bsp/\libhal_bsp.a(alt_exit.o)
+                                0x108 (size before relaxing)
+ .debug_str     0x00002795       0x14 ../stage4_bsp/\libhal_bsp.a(alt_fstat.o)
+                                0x2a3 (size before relaxing)
+ .debug_str     0x000027a9       0x15 ../stage4_bsp/\libhal_bsp.a(alt_isatty.o)
+                                0x2ab (size before relaxing)
+ .debug_str     0x000027be       0x14 ../stage4_bsp/\libhal_bsp.a(alt_lseek.o)
+                                0x1c8 (size before relaxing)
+ .debug_str     0x000027d2       0x1a ../stage4_bsp/\libhal_bsp.a(alt_malloc_lock.o)
+                                0x4a5 (size before relaxing)
+ .debug_str     0x000027ec       0x13 ../stage4_bsp/\libhal_bsp.a(alt_read.o)
+                                0x2ae (size before relaxing)
+ .debug_str     0x000027ff       0x61 ../stage4_bsp/\libhal_bsp.a(alt_sbrk.o)
+                                0x18b (size before relaxing)
+ .debug_str     0x00002860       0x14 ../stage4_bsp/\libhal_bsp.a(alt_write.o)
+                                0x2af (size before relaxing)
+
+.debug_loc      0x00000000     0x7fb7
+ *(.debug_loc)
+ .debug_loc     0x00000000      0x5a0 obj/default/src/common/fifo_driver/fifo_avalon.o
+ .debug_loc     0x000005a0      0x386 obj/default/src/common/perf.o
+ .debug_loc     0x00000926      0x111 obj/default/src/common/stage_debug.o
+ .debug_loc     0x00000a37      0x857 obj/default/src/src/main.o
+ .debug_loc     0x0000128e      0x1a8 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/mno-hw-mul\libgcc.a(_muldi3.o)
+ .debug_loc     0x00001436     0x1202 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/mno-hw-mul\libgcc.a(_udivdi3.o)
+ .debug_loc     0x00002638      0x338 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/mno-hw-mul\libgcc.a(lib2-divmod.o)
+ .debug_loc     0x00002970       0x93 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/mno-hw-mul\libgcc.a(lib2-mul.o)
+ .debug_loc     0x00002a03       0x58 ../stage4_bsp/\libhal_bsp.a(alt_load.o)
+ .debug_loc     0x00002a5b       0x2c ../stage4_bsp/\libhal_bsp.a(alt_main.o)
+ .debug_loc     0x00002a87       0x2c ../stage4_bsp/\libhal_bsp.a(alt_putstr.o)
+ .debug_loc     0x00002ab3       0x58 ../stage4_bsp/\libhal_bsp.a(alt_tick.o)
+ .debug_loc     0x00002b0b       0x84 ../stage4_bsp/\libhal_bsp.a(alt_sys_init.o)
+ .debug_loc     0x00002b8f       0xb0 ../stage4_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_fd.o)
+ .debug_loc     0x00002c3f       0xb0 ../stage4_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_init.o)
+ .debug_loc     0x00002cef       0x2c ../stage4_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_ioctl.o)
+ .debug_loc     0x00002d1b       0x2c ../stage4_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_read.o)
+ .debug_loc     0x00002d47       0x2c ../stage4_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_write.o)
+ .debug_loc     0x00002d73       0x58 ../stage4_bsp/\libhal_bsp.a(altera_avalon_timer_sc.o)
+ .debug_loc     0x00002dcb       0x2c ../stage4_bsp/\libhal_bsp.a(alt_alarm_start.o)
+ .debug_loc     0x00002df7       0x58 ../stage4_bsp/\libhal_bsp.a(alt_close.o)
+ .debug_loc     0x00002e4f       0x2c ../stage4_bsp/\libhal_bsp.a(alt_dcache_flush_all.o)
+ .debug_loc     0x00002e7b       0x2c ../stage4_bsp/\libhal_bsp.a(alt_dev.o)
+ .debug_loc     0x00002ea7       0x58 ../stage4_bsp/\libhal_bsp.a(alt_dev_llist_insert.o)
+ .debug_loc     0x00002eff       0x2c ../stage4_bsp/\libhal_bsp.a(alt_do_ctors.o)
+ .debug_loc     0x00002f2b       0x2c ../stage4_bsp/\libhal_bsp.a(alt_do_dtors.o)
+ .debug_loc     0x00002f57       0x2c ../stage4_bsp/\libhal_bsp.a(alt_icache_flush_all.o)
+ .debug_loc     0x00002f83       0xb0 ../stage4_bsp/\libhal_bsp.a(alt_iic.o)
+ .debug_loc     0x00003033       0x2c ../stage4_bsp/\libhal_bsp.a(alt_iic_isr_register.o)
+ .debug_loc     0x0000305f       0x58 ../stage4_bsp/\libhal_bsp.a(alt_io_redirect.o)
+ .debug_loc     0x000030b7       0x2c ../stage4_bsp/\libhal_bsp.a(alt_irq_handler.o)
+ .debug_loc     0x000030e3       0x84 ../stage4_bsp/\libhal_bsp.a(alt_open.o)
+ .debug_loc     0x00003167       0x2c ../stage4_bsp/\libhal_bsp.a(alt_release_fd.o)
+ .debug_loc     0x00003193       0x2c ../stage4_bsp/\libhal_bsp.a(altera_nios2_qsys_irq.o)
+ .debug_loc     0x000031bf       0x2c ../stage4_bsp/\libhal_bsp.a(alt_find_dev.o)
+ .debug_loc     0x000031eb       0x2c ../stage4_bsp/\libhal_bsp.a(alt_find_file.o)
+ .debug_loc     0x00003217       0x2c ../stage4_bsp/\libhal_bsp.a(alt_get_fd.o)
+ .debug_loc     0x00003243       0x2c c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-atexit.o)
+ .debug_loc     0x0000326f       0x3e c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-exit.o)
+ .debug_loc     0x000032ad       0xf1 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fputs.o)
+ .debug_loc     0x0000339e      0x50c c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fvwrite.o)
+ .debug_loc     0x000038aa      0xb50 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-mallocr.o)
+ .debug_loc     0x000043fa      0x239 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-memchr.o)
+ .debug_loc     0x00004633      0x103 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-memcmp.o)
+ .debug_loc     0x00004736      0x29c c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-memcpy.o)
+ .debug_loc     0x000049d2      0x301 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-memmove.o)
+ .debug_loc     0x00004cd3     0x1136 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-reallocr.o)
+ .debug_loc     0x00005e09       0x86 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-sbrkr.o)
+ .debug_loc     0x00005e8f       0x52 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-strlen.o)
+ .debug_loc     0x00005ee1       0xba c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-wsetup.o)
+ .debug_loc     0x00005f9b      0x194 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-__atexit.o)
+ .debug_loc     0x0000612f      0x1e1 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-__call_atexit.o)
+ .debug_loc     0x00006310      0x259 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fflush.o)
+ .debug_loc     0x00006569      0x2a7 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-findfp.o)
+ .debug_loc     0x00006810      0x668 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-freer.o)
+ .debug_loc     0x00006e78      0x2ae c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fwalk.o)
+ .debug_loc     0x00007126      0x16a c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-makebuf.o)
+ .debug_loc     0x00007290      0x1b7 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-memset.o)
+ .debug_loc     0x00007447      0x379 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-stdio.o)
+ .debug_loc     0x000077c0       0xde c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-writer.o)
+ .debug_loc     0x0000789e       0x86 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-closer.o)
+ .debug_loc     0x00007924      0x136 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fclose.o)
+ .debug_loc     0x00007a5a       0xb2 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fstatr.o)
+ .debug_loc     0x00007b0c       0x86 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-isattyr.o)
+ .debug_loc     0x00007b92       0xde c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-lseekr.o)
+ .debug_loc     0x00007c70       0xde c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-readr.o)
+ .debug_loc     0x00007d4e       0x2c ../stage4_bsp/\libhal_bsp.a(alt_exit.o)
+ .debug_loc     0x00007d7a       0x58 ../stage4_bsp/\libhal_bsp.a(alt_fstat.o)
+ .debug_loc     0x00007dd2       0x59 ../stage4_bsp/\libhal_bsp.a(alt_isatty.o)
+ .debug_loc     0x00007e2b       0x58 ../stage4_bsp/\libhal_bsp.a(alt_lseek.o)
+ .debug_loc     0x00007e83       0x58 ../stage4_bsp/\libhal_bsp.a(alt_malloc_lock.o)
+ .debug_loc     0x00007edb       0x58 ../stage4_bsp/\libhal_bsp.a(alt_read.o)
+ .debug_loc     0x00007f33       0x2c ../stage4_bsp/\libhal_bsp.a(alt_sbrk.o)
+ .debug_loc     0x00007f5f       0x58 ../stage4_bsp/\libhal_bsp.a(alt_write.o)
+
+.debug_macinfo
+ *(.debug_macinfo)
+
+.debug_weaknames
+ *(.debug_weaknames)
+
+.debug_funcnames
+ *(.debug_funcnames)
+
+.debug_typenames
+ *(.debug_typenames)
+
+.debug_varnames
+ *(.debug_varnames)
+
+.debug_alt_sim_info
+                0x00000000       0x10
+ *(.debug_alt_sim_info)
+ .debug_alt_sim_info
+                0x00000000       0x10 ../stage4_bsp//obj/HAL/src/crt0.o
+                0x04000000                __alt_data_end = 0x4000000
+                0x04000000                PROVIDE (__alt_stack_pointer, __alt_data_end)
+                0x038020bc                PROVIDE (__alt_stack_limit, __alt_stack_base)
+                0x038020bc                PROVIDE (__alt_heap_start, end)
+                0x04000000                PROVIDE (__alt_heap_limit, 0x4000000)
+OUTPUT(stage4.elf elf32-littlenios2)
+
+.debug_ranges   0x00000000      0x918
+ .debug_ranges  0x00000000       0x20 ../stage4_bsp//obj/HAL/src/crt0.o
+ .debug_ranges  0x00000020       0x78 obj/default/src/common/fifo_driver/fifo_avalon.o
+ .debug_ranges  0x00000098      0x158 obj/default/src/common/perf.o
+ .debug_ranges  0x000001f0      0x1a0 obj/default/src/src/main.o
+ .debug_ranges  0x00000390       0x70 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/mno-hw-mul\libgcc.a(_muldi3.o)
+ .debug_ranges  0x00000400      0x1a0 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/mno-hw-mul\libgcc.a(_udivdi3.o)
+ .debug_ranges  0x000005a0       0x30 ../stage4_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_init.o)
+ .debug_ranges  0x000005d0       0x18 ../stage4_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_read.o)
+ .debug_ranges  0x000005e8       0x30 ../stage4_bsp/\libhal_bsp.a(alt_iic.o)
+ .debug_ranges  0x00000618       0x28 ../stage4_bsp/\libhal_bsp.a(alt_irq_entry.o)
+ .debug_ranges  0x00000640       0x10 ../stage4_bsp/\libhal_bsp.a(alt_irq_handler.o)
+ .debug_ranges  0x00000650       0x30 ../stage4_bsp/\libhal_bsp.a(alt_exception_entry.o)
+ .debug_ranges  0x00000680       0x18 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fvwrite.o)
+ .debug_ranges  0x00000698       0x70 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-mallocr.o)
+ .debug_ranges  0x00000708      0x158 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-reallocr.o)
+ .debug_ranges  0x00000860       0x18 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-__call_atexit.o)
+ .debug_ranges  0x00000878       0x20 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fflush.o)
+ .debug_ranges  0x00000898       0x80 c:/altera/13.1/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.7.3/../../../../../H-i686-mingw32/nios2-elf/lib/mno-hw-mul\libc.a(lib_a-fwalk.o)

@@ -1,0 +1,89 @@
+
+State Machine - |TopLevel|Qsys:inst|Qsys_sdram_controller:sdram_controller|m_next
+Name m_next.010000000 m_next.000010000 m_next.000001000 m_next.000000001 
+m_next.000000001 0 0 0 0 
+m_next.000001000 0 0 1 1 
+m_next.000010000 0 1 0 1 
+m_next.010000000 1 0 0 1 
+
+State Machine - |TopLevel|Qsys:inst|Qsys_sdram_controller:sdram_controller|m_state
+Name m_state.100000000 m_state.010000000 m_state.001000000 m_state.000100000 m_state.000010000 m_state.000001000 m_state.000000100 m_state.000000010 m_state.000000001 
+m_state.000000001 0 0 0 0 0 0 0 0 0 
+m_state.000000010 0 0 0 0 0 0 0 1 1 
+m_state.000000100 0 0 0 0 0 0 1 0 1 
+m_state.000001000 0 0 0 0 0 1 0 0 1 
+m_state.000010000 0 0 0 0 1 0 0 0 1 
+m_state.000100000 0 0 0 1 0 0 0 0 1 
+m_state.001000000 0 0 1 0 0 0 0 0 1 
+m_state.010000000 0 1 0 0 0 0 0 0 1 
+m_state.100000000 1 0 0 0 0 0 0 0 1 
+
+State Machine - |TopLevel|Qsys:inst|Qsys_sdram_controller:sdram_controller|i_next
+Name i_next.111 i_next.101 i_next.010 i_next.000 
+i_next.000 0 0 0 0 
+i_next.010 0 0 1 1 
+i_next.101 0 1 0 1 
+i_next.111 1 0 0 1 
+
+State Machine - |TopLevel|Qsys:inst|Qsys_sdram_controller:sdram_controller|i_state
+Name i_state.111 i_state.101 i_state.011 i_state.010 i_state.001 i_state.000 
+i_state.000 0 0 0 0 0 0 
+i_state.001 0 0 0 0 1 1 
+i_state.010 0 0 0 1 0 1 
+i_state.011 0 0 1 0 0 1 
+i_state.101 0 1 0 0 0 1 
+i_state.111 1 0 0 0 0 1 
+
+State Machine - |TopLevel|Qsys:inst|Qsys_nios2_s6:nios2_s6|Qsys_nios2_s6_nios2_oci:the_Qsys_nios2_s6_nios2_oci|Qsys_nios2_s6_jtag_debug_module_wrapper:the_Qsys_nios2_s6_jtag_debug_module_wrapper|Qsys_nios2_s6_jtag_debug_module_tck:the_Qsys_nios2_s6_jtag_debug_module_tck|DRsize
+Name DRsize.101 DRsize.100 DRsize.011 DRsize.010 DRsize.001 DRsize.000 
+DRsize.000 0 0 0 0 0 0 
+DRsize.001 0 0 0 0 1 1 
+DRsize.010 0 0 0 1 0 1 
+DRsize.011 0 0 1 0 0 1 
+DRsize.100 0 1 0 0 0 1 
+DRsize.101 1 0 0 0 0 1 
+
+State Machine - |TopLevel|Qsys:inst|Qsys_nios2_s5:nios2_s5|Qsys_nios2_s5_nios2_oci:the_Qsys_nios2_s5_nios2_oci|Qsys_nios2_s5_jtag_debug_module_wrapper:the_Qsys_nios2_s5_jtag_debug_module_wrapper|Qsys_nios2_s5_jtag_debug_module_tck:the_Qsys_nios2_s5_jtag_debug_module_tck|DRsize
+Name DRsize.101 DRsize.100 DRsize.011 DRsize.010 DRsize.001 DRsize.000 
+DRsize.000 0 0 0 0 0 0 
+DRsize.001 0 0 0 0 1 1 
+DRsize.010 0 0 0 1 0 1 
+DRsize.011 0 0 1 0 0 1 
+DRsize.100 0 1 0 0 0 1 
+DRsize.101 1 0 0 0 0 1 
+
+State Machine - |TopLevel|Qsys:inst|Qsys_nios2_s4:nios2_s4|Qsys_nios2_s4_nios2_oci:the_Qsys_nios2_s4_nios2_oci|Qsys_nios2_s4_jtag_debug_module_wrapper:the_Qsys_nios2_s4_jtag_debug_module_wrapper|Qsys_nios2_s4_jtag_debug_module_tck:the_Qsys_nios2_s4_jtag_debug_module_tck|DRsize
+Name DRsize.101 DRsize.100 DRsize.011 DRsize.010 DRsize.001 DRsize.000 
+DRsize.000 0 0 0 0 0 0 
+DRsize.001 0 0 0 0 1 1 
+DRsize.010 0 0 0 1 0 1 
+DRsize.011 0 0 1 0 0 1 
+DRsize.100 0 1 0 0 0 1 
+DRsize.101 1 0 0 0 0 1 
+
+State Machine - |TopLevel|Qsys:inst|Qsys_nios2_s3:nios2_s3|Qsys_nios2_s3_nios2_oci:the_Qsys_nios2_s3_nios2_oci|Qsys_nios2_s3_jtag_debug_module_wrapper:the_Qsys_nios2_s3_jtag_debug_module_wrapper|Qsys_nios2_s3_jtag_debug_module_tck:the_Qsys_nios2_s3_jtag_debug_module_tck|DRsize
+Name DRsize.101 DRsize.100 DRsize.011 DRsize.010 DRsize.001 DRsize.000 
+DRsize.000 0 0 0 0 0 0 
+DRsize.001 0 0 0 0 1 1 
+DRsize.010 0 0 0 1 0 1 
+DRsize.011 0 0 1 0 0 1 
+DRsize.100 0 1 0 0 0 1 
+DRsize.101 1 0 0 0 0 1 
+
+State Machine - |TopLevel|Qsys:inst|Qsys_nios2_s2:nios2_s2|Qsys_nios2_s2_nios2_oci:the_Qsys_nios2_s2_nios2_oci|Qsys_nios2_s2_jtag_debug_module_wrapper:the_Qsys_nios2_s2_jtag_debug_module_wrapper|Qsys_nios2_s2_jtag_debug_module_tck:the_Qsys_nios2_s2_jtag_debug_module_tck|DRsize
+Name DRsize.101 DRsize.100 DRsize.011 DRsize.010 DRsize.001 DRsize.000 
+DRsize.000 0 0 0 0 0 0 
+DRsize.001 0 0 0 0 1 1 
+DRsize.010 0 0 0 1 0 1 
+DRsize.011 0 0 1 0 0 1 
+DRsize.100 0 1 0 0 0 1 
+DRsize.101 1 0 0 0 0 1 
+
+State Machine - |TopLevel|Qsys:inst|Qsys_nios2_s1:nios2_s1|Qsys_nios2_s1_nios2_oci:the_Qsys_nios2_s1_nios2_oci|Qsys_nios2_s1_jtag_debug_module_wrapper:the_Qsys_nios2_s1_jtag_debug_module_wrapper|Qsys_nios2_s1_jtag_debug_module_tck:the_Qsys_nios2_s1_jtag_debug_module_tck|DRsize
+Name DRsize.101 DRsize.100 DRsize.011 DRsize.010 DRsize.001 DRsize.000 
+DRsize.000 0 0 0 0 0 0 
+DRsize.001 0 0 0 0 1 1 
+DRsize.010 0 0 0 1 0 1 
+DRsize.011 0 0 1 0 0 1 
+DRsize.100 0 1 0 0 0 1 
+DRsize.101 1 0 0 0 0 1 

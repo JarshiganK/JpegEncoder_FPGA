@@ -1,0 +1,1537 @@
+!SESSION 2026-03-09 10:56:16.061 -----------------------------------------------
+eclipse.buildId=M20120208-0800
+java.version=1.6.0_23
+java.vendor=Sun Microsystems Inc.
+BootLoader constants: OS=win32, ARCH=x86, WS=win32, NL=en_GB
+Framework arguments:  -product org.eclipse.epp.package.cpp.product -perspective com.altera.sbtgui.ui.cPerspective
+Command-line arguments:  -os win32 -ws win32 -arch x86 -product org.eclipse.epp.package.cpp.product -perspective com.altera.sbtgui.ui.cPerspective
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-03-09 10:57:02.580
+!MESSAGE Indexed 'stage1_bsp' (83 sources, 118 headers) in 1.51 sec: 2,817 declarations; 4,672 references; 62 unresolved inclusions; 448 syntax errors; 240 unresolved names (3.11%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-03-09 10:57:03.425
+!MESSAGE Indexed 'stage1' (0 sources, 13 headers) in 0.01 sec: 0 declarations; 0 references; 13 unresolved inclusions; 0 syntax errors; 0 unresolved names (0.00%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-03-09 10:57:28.876
+!MESSAGE Indexed 'stage2_bsp' (83 sources, 98 headers) in 0.72 sec: 1,821 declarations; 3,376 references; 91 unresolved inclusions; 50 syntax errors; 171 unresolved names (3.19%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-03-09 10:57:29.873
+!MESSAGE Indexed 'stage2' (0 sources, 13 headers) in 0.01 sec: 0 declarations; 0 references; 13 unresolved inclusions; 0 syntax errors; 0 unresolved names (0.00%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-03-09 10:57:55.800
+!MESSAGE Indexed 'stage3_bsp' (83 sources, 110 headers) in 0.81 sec: 2,299 declarations; 3,778 references; 99 unresolved inclusions; 5 syntax errors; 212 unresolved names (3.37%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-03-09 10:57:56.904
+!MESSAGE Indexed 'stage3' (0 sources, 13 headers) in 0.00 sec: 0 declarations; 0 references; 13 unresolved inclusions; 0 syntax errors; 0 unresolved names (0.00%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-03-09 10:58:17.705
+!MESSAGE Indexed 'stage4_bsp' (83 sources, 110 headers) in 0.69 sec: 2,300 declarations; 3,689 references; 94 unresolved inclusions; 5 syntax errors; 179 unresolved names (2.90%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-03-09 10:58:18.719
+!MESSAGE Indexed 'stage4' (0 sources, 13 headers) in 0.00 sec: 0 declarations; 0 references; 13 unresolved inclusions; 0 syntax errors; 0 unresolved names (0.00%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-03-09 10:58:42.940
+!MESSAGE Indexed 'stage5_bsp' (83 sources, 110 headers) in 0.69 sec: 2,300 declarations; 3,749 references; 94 unresolved inclusions; 5 syntax errors; 199 unresolved names (3.19%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-03-09 10:58:44.084
+!MESSAGE Indexed 'stage5' (0 sources, 13 headers) in 0.00 sec: 0 declarations; 0 references; 13 unresolved inclusions; 0 syntax errors; 0 unresolved names (0.00%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-03-09 10:59:06.438
+!MESSAGE Indexed 'stage6_bsp' (83 sources, 79 headers) in 0.55 sec: 1,479 declarations; 3,064 references; 114 unresolved inclusions; 5 syntax errors; 221 unresolved names (4.64%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-03-09 10:59:07.561
+!MESSAGE Indexed 'stage6' (0 sources, 13 headers) in 0.01 sec: 0 declarations; 0 references; 13 unresolved inclusions; 0 syntax errors; 0 unresolved names (0.00%)
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 11:10:16.271
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 11:10:18.174
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage1/stage1.elf]
+
+!ENTRY com.altera.sbtgui.launch 4 0 2026-03-09 11:10:21.417
+!MESSAGE Failed Executing: [nios2-download, '--cable=USB-Blaster on localhost [USB-0]', --device=1, --instance=0, --go, --accept-bad-sysid, --sidp=0x8021108, /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage1/stage1.elf] return code: 4, 'other error'
+
+!ENTRY com.altera.sbtgui.launch 4 0 2026-03-09 11:10:21.417
+!MESSAGE Downloading ELF Process failed
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 11:10:58.684
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=1 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 11:11:00.593
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=1 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage2/stage2.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 11:11:57.137
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=2 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 11:11:59.035
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=2 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage3/stage3.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 11:12:32.428
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=3 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 11:12:34.355
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=3 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage4/stage4.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 11:13:06.751
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=4 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 11:13:08.664
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=4 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage5/stage5.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 11:13:33.122
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=5 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 11:13:35.020
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=5 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage6/stage6.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 11:15:08.247
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 11:15:10.154
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage1/stage1.elf]
+
+!ENTRY com.altera.sbtgui.launch 4 0 2026-03-09 11:15:13.371
+!MESSAGE Failed Executing: [nios2-download, '--cable=USB-Blaster on localhost [USB-0]', --device=1, --instance=0, --go, --accept-bad-sysid, --sidp=0x8021108, /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage1/stage1.elf] return code: 4, 'other error'
+
+!ENTRY com.altera.sbtgui.launch 4 0 2026-03-09 11:15:13.371
+!MESSAGE Downloading ELF Process failed
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 11:15:28.374
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 11:15:30.379
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage1/stage1.elf]
+
+!ENTRY com.altera.sbtgui.launch 4 0 2026-03-09 11:15:33.600
+!MESSAGE Failed Executing: [nios2-download, '--cable=USB-Blaster on localhost [USB-0]', --device=1, --instance=0, --go, --accept-bad-sysid, --sidp=0x8021108, /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage1/stage1.elf] return code: 4, 'other error'
+
+!ENTRY com.altera.sbtgui.launch 4 0 2026-03-09 11:15:33.600
+!MESSAGE Downloading ELF Process failed
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 11:33:41.063
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 11:33:42.993
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage1/stage1.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 11:33:58.260
+!MESSAGE Terminated Launch with connection: 11USB-Blaster on localhost [USB-0]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 11:33:58.795
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=1 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 11:34:00.667
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=1 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage2/stage2.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 11:34:16.369
+!MESSAGE Terminated Launch with connection: 12USB-Blaster on localhost [USB-0]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 11:34:16.883
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=2 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 11:34:59.140
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=2 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage3/stage3.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 11:35:01.643
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=3 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 11:35:03.516
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=3 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage4/stage4.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 11:35:22.376
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=4 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 11:35:24.250
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=4 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage5/stage5.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 11:35:41.331
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=5 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 11:35:43.193
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=5 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage6/stage6.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 11:44:21.159
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=5 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 11:44:23.083
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=5 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage6/stage6.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 11:44:29.164
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=4 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 11:44:31.024
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=4 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage5/stage5.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 11:45:10.739
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 4 0 2026-03-09 11:45:12.548
+!MESSAGE Failed Executing: [nios2-download, '--cable=USB-Blaster on localhost [USB-0]', --device=1, --instance=0, --stop, --accept-bad-sysid, --sidp=0x8021108] return code: 8
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 11:45:12.569
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage1/stage1.elf]
+
+!ENTRY com.altera.sbtgui.launch 4 0 2026-03-09 11:45:14.663
+!MESSAGE Failed Executing: [nios2-download, '--cable=USB-Blaster on localhost [USB-0]', --device=1, --instance=0, --go, --accept-bad-sysid, --sidp=0x8021108, /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage1/stage1.elf] return code: 8
+
+!ENTRY com.altera.sbtgui.launch 4 0 2026-03-09 11:45:14.663
+!MESSAGE Downloading ELF Process failed
+!SESSION 2026-03-09 11:45:35.077 -----------------------------------------------
+eclipse.buildId=M20120208-0800
+java.version=1.6.0_23
+java.vendor=Sun Microsystems Inc.
+BootLoader constants: OS=win32, ARCH=x86, WS=win32, NL=en_GB
+Framework arguments:  -product org.eclipse.epp.package.cpp.product -perspective com.altera.sbtgui.ui.cPerspective
+Command-line arguments:  -os win32 -ws win32 -arch x86 -product org.eclipse.epp.package.cpp.product -perspective com.altera.sbtgui.ui.cPerspective
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 11:46:11.735
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 4 0 2026-03-09 11:46:13.546
+!MESSAGE Failed Executing: [nios2-download, '--cable=USB-Blaster on localhost [USB-0]', --device=1, --instance=0, --stop, --accept-bad-sysid, --sidp=0x8021108] return code: 8
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 11:46:13.566
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage1/stage1.elf]
+
+!ENTRY com.altera.sbtgui.launch 4 0 2026-03-09 11:46:15.676
+!MESSAGE Failed Executing: [nios2-download, '--cable=USB-Blaster on localhost [USB-0]', --device=1, --instance=0, --go, --accept-bad-sysid, --sidp=0x8021108, /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage1/stage1.elf] return code: 8
+
+!ENTRY com.altera.sbtgui.launch 4 0 2026-03-09 11:46:15.676
+!MESSAGE Downloading ELF Process failed
+!SESSION 2026-03-09 11:47:02.744 -----------------------------------------------
+eclipse.buildId=M20120208-0800
+java.version=1.6.0_23
+java.vendor=Sun Microsystems Inc.
+BootLoader constants: OS=win32, ARCH=x86, WS=win32, NL=en_GB
+Framework arguments:  -product org.eclipse.epp.package.cpp.product -perspective com.altera.sbtgui.ui.cPerspective
+Command-line arguments:  -os win32 -ws win32 -arch x86 -product org.eclipse.epp.package.cpp.product -perspective com.altera.sbtgui.ui.cPerspective
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 11:47:15.213
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 11:47:17.167
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage1/stage1.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 11:47:23.633
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=1 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 11:47:25.535
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=1 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage2/stage2.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 11:47:32.411
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=2 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 11:47:34.286
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=2 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage3/stage3.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 11:47:40.897
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=3 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 11:47:42.763
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=3 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage4/stage4.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 11:47:48.874
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=4 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 11:47:50.741
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=4 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage5/stage5.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 11:47:57.307
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=5 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 11:47:59.201
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=5 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage6/stage6.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 11:50:02.541
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 11:50:04.453
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage1/stage1.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 11:56:17.912
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=1 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 11:56:19.803
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=1 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage2/stage2.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 11:56:24.402
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=2 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 11:56:26.306
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=2 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage3/stage3.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 11:56:30.761
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=3 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 11:56:32.630
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=3 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage4/stage4.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 11:56:38.002
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=4 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 11:56:39.883
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=4 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage5/stage5.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 11:56:45.096
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=5 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 11:56:46.996
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=5 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage6/stage6.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 12:12:29.830
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 12:12:31.785
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage1/stage1.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 12:12:37.427
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=1 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 12:12:39.290
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=1 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage2/stage2.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 12:12:44.860
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=2 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 12:12:46.754
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=2 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage3/stage3.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 12:12:52.421
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=3 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 12:12:54.285
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=3 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage4/stage4.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 12:13:18.866
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=4 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 12:13:20.793
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=4 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage5/stage5.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 12:13:27.960
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=5 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 12:13:29.824
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=5 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage6/stage6.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 12:23:16.513
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 12:23:18.446
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage1/stage1.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 12:23:24.446
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=1 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 12:23:26.349
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=1 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage2/stage2.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 12:23:31.635
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=2 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 12:23:33.517
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=2 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage3/stage3.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 12:23:39.487
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=3 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 12:23:41.370
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=3 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage4/stage4.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 12:23:46.195
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=4 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 12:23:48.055
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=4 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage5/stage5.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 12:23:51.197
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=5 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 12:23:53.096
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=5 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage6/stage6.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 12:39:40.139
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 12:39:42.071
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage1/stage1.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 12:39:49.964
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=1 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 12:39:51.856
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=1 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage2/stage2.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 12:40:00.391
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=2 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 12:40:02.318
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=2 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage3/stage3.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 13:34:43.465
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 13:34:45.782
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage1/stage1.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 13:34:54.777
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=1 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 13:34:56.905
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=1 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage2/stage2.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 13:35:03.587
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=2 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 13:35:05.728
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=2 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage3/stage3.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 13:35:12.854
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=3 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 13:35:15.014
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=3 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage4/stage4.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 13:35:20.966
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=4 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 13:35:23.129
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=4 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage5/stage5.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 13:35:28.984
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=5 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 13:35:31.118
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=5 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage6/stage6.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 13:37:12.815
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=4 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 13:37:14.962
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=4 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage5/stage5.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 13:37:20.731
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=5 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 13:37:22.904
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=5 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage6/stage6.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 13:40:20.534
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 4 0 2026-03-09 13:40:22.604
+!MESSAGE Failed Executing: [nios2-download, '--cable=USB-Blaster on localhost [USB-0]', --device=1, --instance=0, --stop, --accept-bad-sysid, --sidp=0x8021108] return code: 8
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 13:40:22.618
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage1/stage1.elf]
+
+!ENTRY com.altera.sbtgui.launch 4 0 2026-03-09 13:40:25.119
+!MESSAGE Failed Executing: [nios2-download, '--cable=USB-Blaster on localhost [USB-0]', --device=1, --instance=0, --go, --accept-bad-sysid, --sidp=0x8021108, /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage1/stage1.elf] return code: 8
+
+!ENTRY com.altera.sbtgui.launch 4 0 2026-03-09 13:40:25.125
+!MESSAGE Downloading ELF Process failed
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 13:40:32.717
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 13:40:34.874
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage1/stage1.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 13:40:40.654
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=1 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 13:40:42.796
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=1 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage2/stage2.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 13:40:50.857
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=2 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 13:40:53.025
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=2 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage3/stage3.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 13:41:03.100
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=3 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 13:41:05.231
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=3 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage4/stage4.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 13:41:14.475
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=4 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 13:41:16.598
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=4 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage5/stage5.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 13:41:36.273
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=5 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 13:41:38.450
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=5 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage6/stage6.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 13:44:34.274
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 13:44:36.408
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage1/stage1.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 13:44:42.457
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=1 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 13:44:44.703
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=1 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage2/stage2.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 13:44:50.714
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=2 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 13:44:52.875
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=2 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage3/stage3.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 13:44:58.741
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=3 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 13:45:00.861
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=3 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage4/stage4.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 13:45:06.855
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=4 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 13:45:08.987
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=4 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage5/stage5.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 13:45:15.702
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=5 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 13:45:17.834
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=5 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage6/stage6.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 13:50:30.465
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 4 0 2026-03-09 13:50:32.637
+!MESSAGE Failed Executing: [nios2-download, '--cable=USB-Blaster on localhost [USB-0]', --device=1, --instance=0, --stop, --accept-bad-sysid, --sidp=0x8021108] return code: 8
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 13:50:32.658
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage1/stage1.elf]
+
+!ENTRY com.altera.sbtgui.launch 4 0 2026-03-09 13:50:35.215
+!MESSAGE Failed Executing: [nios2-download, '--cable=USB-Blaster on localhost [USB-0]', --device=1, --instance=0, --go, --accept-bad-sysid, --sidp=0x8021108, /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage1/stage1.elf] return code: 8
+
+!ENTRY com.altera.sbtgui.launch 4 0 2026-03-09 13:50:35.215
+!MESSAGE Downloading ELF Process failed
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 13:50:42.271
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 13:50:44.393
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage1/stage1.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 13:50:50.165
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=1 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 13:50:52.393
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=1 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage2/stage2.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 13:50:58.283
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=2 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 13:51:00.416
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=2 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage3/stage3.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 13:51:06.316
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=3 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 13:51:08.446
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=3 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage4/stage4.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 13:51:14.084
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=4 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 13:51:16.226
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=4 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage5/stage5.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 13:51:22.316
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=5 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 13:51:24.431
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=5 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage6/stage6.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 15:30:44.642
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 15:30:46.897
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage1/stage1.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 15:30:52.804
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=1 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 15:30:54.938
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=1 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage2/stage2.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 15:31:00.935
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=2 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 15:31:03.143
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=2 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage3/stage3.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 15:31:09.089
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=3 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 15:31:11.222
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=3 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage4/stage4.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 15:31:16.872
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=4 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 15:31:19.050
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=4 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage5/stage5.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 15:31:24.970
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=5 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 15:31:27.099
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=5 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage6/stage6.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 15:38:16.791
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 15:38:19.050
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage1/stage1.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 15:38:25.850
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=1 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 15:38:27.967
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=1 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage2/stage2.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 15:38:33.055
+!MESSAGE Terminated Launch with connection: 11USB-Blaster on localhost [USB-0]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 15:38:33.663
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=1 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 15:38:35.767
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=1 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 15:38:36.301
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=1 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage2/stage2.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 15:38:38.247
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=1 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage2/stage2.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 15:38:50.002
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=2 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 15:38:52.186
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=2 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage3/stage3.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 15:38:59.385
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=3 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 15:39:01.518
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=3 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage4/stage4.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 15:39:08.966
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=4 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 15:39:11.122
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=4 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage5/stage5.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 15:39:19.215
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=5 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 15:39:21.382
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=5 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage6/stage6.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 15:45:18.020
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 15:45:20.355
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage1/stage1.elf]
+
+!ENTRY com.altera.sbtgui.launch 4 0 2026-03-09 15:45:24.089
+!MESSAGE Failed Executing: [nios2-download, '--cable=USB-Blaster on localhost [USB-0]', --device=1, --instance=0, --go, --accept-bad-sysid, --sidp=0x8021108, /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage1/stage1.elf] return code: 4, 'other error'
+
+!ENTRY com.altera.sbtgui.launch 4 0 2026-03-09 15:45:24.089
+!MESSAGE Downloading ELF Process failed
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 15:45:31.483
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 15:45:33.719
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage1/stage1.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 15:45:41.568
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=1 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 15:45:43.813
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=1 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage2/stage2.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 15:45:52.762
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=2 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 15:45:54.936
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=2 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage3/stage3.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 15:46:04.732
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=3 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 15:46:06.958
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=3 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage4/stage4.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 15:46:15.573
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=4 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 15:46:17.779
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=4 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage5/stage5.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 15:46:27.559
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=5 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 15:46:29.728
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=5 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage6/stage6.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 15:53:26.032
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 15:53:28.397
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage1/stage1.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 15:53:34.965
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=1 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 15:53:37.146
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=1 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage2/stage2.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 15:53:43.868
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=2 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 15:53:46.087
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=2 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage3/stage3.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 15:53:54.170
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=3 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 15:53:56.386
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=3 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage4/stage4.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 15:54:07.009
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=4 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 15:54:09.241
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=4 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage5/stage5.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 15:54:17.428
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=5 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 15:54:19.624
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=5 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage6/stage6.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 16:06:25.309
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 16:06:27.243
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage1/stage1.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 16:06:39.988
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=1 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 16:06:41.880
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=1 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage2/stage2.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 16:06:49.135
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=2 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 16:06:51.049
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=2 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage3/stage3.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 16:07:04.266
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=3 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 16:07:06.198
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=3 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage4/stage4.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 16:07:21.669
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=4 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 16:07:23.566
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=4 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage5/stage5.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 16:07:36.164
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=5 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 16:07:38.047
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=5 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage6/stage6.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 16:26:50.337
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 16:26:52.284
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage1/stage1.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 16:27:03.803
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=1 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 16:27:05.727
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=1 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage2/stage2.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 16:27:17.490
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=2 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 16:27:19.383
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=2 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage3/stage3.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 16:27:31.080
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=3 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 16:27:32.984
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=3 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage4/stage4.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 16:27:46.727
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=4 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 16:27:48.636
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=4 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage5/stage5.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 16:28:01.856
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=5 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 16:28:03.792
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=5 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage6/stage6.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 16:42:01.252
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 16:42:03.213
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage1/stage1.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 16:42:27.966
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 16:42:29.907
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage1/stage1.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 16:42:41.268
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=1 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 16:42:43.180
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=1 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage2/stage2.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 16:42:54.457
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=2 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 16:42:56.353
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=2 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage3/stage3.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 16:43:07.938
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=3 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 16:43:09.902
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=3 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage4/stage4.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 16:43:22.005
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=4 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 16:43:23.909
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=4 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage5/stage5.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 16:43:35.793
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=5 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 16:43:37.727
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=5 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage6/stage6.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 16:44:13.087
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 16:44:15.013
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage1/stage1.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 16:52:01.987
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 4 0 2026-03-09 16:52:03.827
+!MESSAGE Failed Executing: [nios2-download, '--cable=USB-Blaster on localhost [USB-0]', --device=1, --instance=0, --stop, --accept-bad-sysid, --sidp=0x8021108] return code: 8
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 16:52:03.848
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage1/stage1.elf]
+
+!ENTRY com.altera.sbtgui.launch 4 0 2026-03-09 16:52:05.977
+!MESSAGE Failed Executing: [nios2-download, '--cable=USB-Blaster on localhost [USB-0]', --device=1, --instance=0, --go, --accept-bad-sysid, --sidp=0x8021108, /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage1/stage1.elf] return code: 8
+
+!ENTRY com.altera.sbtgui.launch 4 0 2026-03-09 16:52:05.977
+!MESSAGE Downloading ELF Process failed
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 16:52:17.057
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 16:52:18.966
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage1/stage1.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 16:52:26.811
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=1 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 16:52:28.716
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=1 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage2/stage2.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 16:52:37.091
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=2 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 16:52:38.988
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=2 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage3/stage3.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 16:52:49.103
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=3 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 16:52:51.000
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=3 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage4/stage4.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 16:53:01.926
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=4 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 16:53:03.826
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=4 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage5/stage5.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 16:53:14.279
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=5 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 16:53:16.197
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=5 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage6/stage6.elf]
+!SESSION 2026-03-09 19:35:07.109 -----------------------------------------------
+eclipse.buildId=M20120208-0800
+java.version=1.6.0_23
+java.vendor=Sun Microsystems Inc.
+BootLoader constants: OS=win32, ARCH=x86, WS=win32, NL=en_GB
+Framework arguments:  -product org.eclipse.epp.package.cpp.product -perspective com.altera.sbtgui.ui.cPerspective
+Command-line arguments:  -os win32 -ws win32 -arch x86 -product org.eclipse.epp.package.cpp.product -perspective com.altera.sbtgui.ui.cPerspective
+
+!ENTRY com.altera.sbtgui.launch 4 0 2026-03-09 19:45:14.142
+!MESSAGE Unable to validate connection settings.
+!STACK 0
+java.lang.Exception
+	at com.altera.embeddedsw.flash.model.internal.SystemConsoleConnectionModel.validateConnectionSettings(SystemConsoleConnectionModel.java:555)
+	at com.altera.sbtgui.launch.hardware.AbstractNios2CLaunchDelegate.launch(AbstractNios2CLaunchDelegate.java:115)
+	at com.altera.sbtgui.launch.hardware.Nios2HardwareLaunchDelegate.launch(Nios2HardwareLaunchDelegate.java:98)
+	at org.eclipse.debug.internal.core.LaunchConfiguration.launch(LaunchConfiguration.java:854)
+	at org.eclipse.debug.internal.core.LaunchConfiguration.launch(LaunchConfiguration.java:703)
+	at org.eclipse.debug.internal.ui.DebugUIPlugin.buildAndLaunch(DebugUIPlugin.java:937)
+	at org.eclipse.debug.internal.ui.DebugUIPlugin$8.run(DebugUIPlugin.java:1141)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:54)
+
+!ENTRY com.altera.sbtgui.launch 4 0 2026-03-09 19:45:14.154
+!MESSAGE Unable to validate connection settings.
+!STACK 0
+java.lang.Exception
+	at com.altera.embeddedsw.flash.model.internal.SystemConsoleConnectionModel.validateConnectionSettings(SystemConsoleConnectionModel.java:555)
+	at com.altera.sbtgui.launch.hardware.AbstractNios2CLaunchDelegate.launch(AbstractNios2CLaunchDelegate.java:115)
+	at com.altera.sbtgui.launch.hardware.Nios2HardwareLaunchDelegate.launch(Nios2HardwareLaunchDelegate.java:98)
+	at org.eclipse.debug.internal.core.LaunchConfiguration.launch(LaunchConfiguration.java:854)
+	at org.eclipse.debug.internal.core.LaunchConfiguration.launch(LaunchConfiguration.java:703)
+	at org.eclipse.debug.internal.ui.DebugUIPlugin.buildAndLaunch(DebugUIPlugin.java:937)
+	at org.eclipse.debug.internal.ui.DebugUIPlugin$8.run(DebugUIPlugin.java:1141)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:54)
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 19:45:42.899
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 19:45:44.965
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage1/stage1.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 19:45:58.016
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=1 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 19:45:59.912
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=1 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage2/stage2.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 19:46:12.651
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=2 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 19:46:14.548
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=2 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage3/stage3.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 19:46:28.191
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=3 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 19:46:30.074
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=3 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage4/stage4.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 19:46:36.102
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=4 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 19:46:38.010
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=4 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage5/stage5.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 19:46:55.545
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=5 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 19:46:57.419
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=5 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage6/stage6.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 20:08:24.440
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 20:08:26.349
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage1/stage1.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 20:08:38.238
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=1 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 20:08:40.123
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=1 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage2/stage2.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 20:08:57.919
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=2 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 20:08:59.797
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=2 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage3/stage3.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 20:09:13.717
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=3 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 20:09:15.579
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=3 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage4/stage4.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 20:09:22.398
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=4 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 20:09:24.278
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=4 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage5/stage5.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 20:09:36.557
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=5 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 20:09:38.439
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=5 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage6/stage6.elf]
+!SESSION 2026-03-09 20:51:17.106 -----------------------------------------------
+eclipse.buildId=M20120208-0800
+java.version=1.6.0_23
+java.vendor=Sun Microsystems Inc.
+BootLoader constants: OS=win32, ARCH=x86, WS=win32, NL=en_GB
+Framework arguments:  -product org.eclipse.epp.package.cpp.product -perspective com.altera.sbtgui.ui.cPerspective
+Command-line arguments:  -os win32 -ws win32 -arch x86 -product org.eclipse.epp.package.cpp.product -perspective com.altera.sbtgui.ui.cPerspective
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 20:52:05.512
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 20:52:07.514
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage1/stage1.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 20:52:20.112
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=1 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 20:52:21.965
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=1 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage2/stage2.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 20:52:32.886
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=2 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 20:52:34.758
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=2 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage3/stage3.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 20:52:47.785
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=3 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 20:52:49.626
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=3 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage4/stage4.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 20:53:01.910
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=4 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 20:53:03.762
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=4 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage5/stage5.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 20:53:16.245
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=5 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 20:53:18.100
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=5 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage6/stage6.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 21:16:14.831
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 21:16:16.728
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage1/stage1.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 21:16:28.952
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=1 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 21:16:30.822
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=1 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage2/stage2.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 21:16:42.980
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=2 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 21:16:44.836
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=2 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage3/stage3.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 21:16:55.711
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=3 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 21:16:57.575
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=3 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage4/stage4.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 21:17:07.974
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=4 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 21:17:09.817
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=4 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage5/stage5.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 21:17:20.823
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=5 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-09 21:17:22.768
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=5 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage6/stage6.elf]
+!SESSION 2026-03-12 22:38:38.910 -----------------------------------------------
+eclipse.buildId=M20120208-0800
+java.version=1.6.0_23
+java.vendor=Sun Microsystems Inc.
+BootLoader constants: OS=win32, ARCH=x86, WS=win32, NL=en_GB
+Framework arguments:  -product org.eclipse.epp.package.cpp.product -perspective com.altera.sbtgui.ui.cPerspective
+Command-line arguments:  -os win32 -ws win32 -arch x86 -product org.eclipse.epp.package.cpp.product -perspective com.altera.sbtgui.ui.cPerspective
+
+!ENTRY org.eclipse.osgi 4 0 2026-03-12 23:22:26.380
+!MESSAGE Unexpected exception occurred loading manifest for bundle at the location: reference:file:plugins/org.eclipse.cdt.build.crossgcc_1.0.2.201202111925.jar.
+!STACK 0
+org.osgi.framework.BundleException: An error occurred while reading the manifest file.
+	at org.eclipse.osgi.framework.util.Headers.parseManifest(Headers.java:259)
+	at org.eclipse.osgi.internal.baseadaptor.AdaptorUtil.loadManifestFrom(AdaptorUtil.java:191)
+	at org.eclipse.core.runtime.internal.adaptor.EclipseStorageHook.getGeneratedManifest0(EclipseStorageHook.java:410)
+	at org.eclipse.core.runtime.internal.adaptor.EclipseStorageHook.getGeneratedManifest(EclipseStorageHook.java:397)
+	at org.eclipse.core.runtime.internal.adaptor.EclipseStorageHook.createCachedManifest(EclipseStorageHook.java:392)
+	at org.eclipse.core.runtime.internal.adaptor.CachedManifest.getManifest(CachedManifest.java:42)
+	at org.eclipse.core.runtime.internal.adaptor.CachedManifest.get(CachedManifest.java:142)
+	at org.eclipse.core.runtime.internal.adaptor.CachedManifest.get(CachedManifest.java:1)
+	at org.eclipse.osgi.framework.internal.core.ManifestLocalization.lookupResourceBundle(ManifestLocalization.java:104)
+	at org.eclipse.osgi.framework.internal.core.ManifestLocalization.getResourceBundle(ManifestLocalization.java:91)
+	at org.eclipse.osgi.framework.internal.core.ManifestLocalization.getHeaders(ManifestLocalization.java:52)
+	at org.eclipse.osgi.framework.internal.core.AbstractBundle.getHeaders(AbstractBundle.java:964)
+	at org.eclipse.osgi.framework.internal.core.AbstractBundle.getHeaders(AbstractBundle.java:911)
+	at org.eclipse.epp.usagedata.internal.gathering.monitors.BundleUsageMonitor.getBundleVersion(BundleUsageMonitor.java:96)
+	at org.eclipse.epp.usagedata.internal.gathering.monitors.BundleUsageMonitor.getBundleVersion(BundleUsageMonitor.java:92)
+	at org.eclipse.epp.usagedata.internal.gathering.monitors.BundleUsageMonitor$1.bundleChanged(BundleUsageMonitor.java:52)
+	at org.eclipse.osgi.framework.internal.core.BundleContextImpl.dispatchEvent(BundleContextImpl.java:847)
+	at org.eclipse.osgi.framework.eventmgr.EventManager.dispatchEvent(EventManager.java:230)
+	at org.eclipse.osgi.framework.eventmgr.EventManager$EventThread.run(EventManager.java:340)
+Caused by: java.util.zip.ZipException: ZipFile closed
+	at java.util.zip.ZipFile.ensureOpenOrZipException(Unknown Source)
+	at java.util.zip.ZipFile.access$1100(Unknown Source)
+	at java.util.zip.ZipFile$ZipFileInputStream.read(Unknown Source)
+	at java.util.zip.ZipFile$1.fill(Unknown Source)
+	at java.util.zip.InflaterInputStream.read(Unknown Source)
+	at org.eclipse.osgi.baseadaptor.bundlefile.ZipBundleEntry$ZipBundleEntryInputStream.read(ZipBundleEntry.java:157)
+	at sun.nio.cs.StreamDecoder.readBytes(Unknown Source)
+	at sun.nio.cs.StreamDecoder.implRead(Unknown Source)
+	at sun.nio.cs.StreamDecoder.read(Unknown Source)
+	at java.io.InputStreamReader.read(Unknown Source)
+	at java.io.BufferedReader.fill(Unknown Source)
+	at java.io.BufferedReader.readLine(Unknown Source)
+	at java.io.BufferedReader.readLine(Unknown Source)
+	at org.eclipse.osgi.util.ManifestElement.parseBundleManifest(ManifestElement.java:516)
+	at org.eclipse.osgi.framework.util.Headers.parseManifest(Headers.java:257)
+	... 18 more
+Root exception:
+java.util.zip.ZipException: ZipFile closed
+	at java.util.zip.ZipFile.ensureOpenOrZipException(Unknown Source)
+	at java.util.zip.ZipFile.access$1100(Unknown Source)
+	at java.util.zip.ZipFile$ZipFileInputStream.read(Unknown Source)
+	at java.util.zip.ZipFile$1.fill(Unknown Source)
+	at java.util.zip.InflaterInputStream.read(Unknown Source)
+	at org.eclipse.osgi.baseadaptor.bundlefile.ZipBundleEntry$ZipBundleEntryInputStream.read(ZipBundleEntry.java:157)
+	at sun.nio.cs.StreamDecoder.readBytes(Unknown Source)
+	at sun.nio.cs.StreamDecoder.implRead(Unknown Source)
+	at sun.nio.cs.StreamDecoder.read(Unknown Source)
+	at java.io.InputStreamReader.read(Unknown Source)
+	at java.io.BufferedReader.fill(Unknown Source)
+	at java.io.BufferedReader.readLine(Unknown Source)
+	at java.io.BufferedReader.readLine(Unknown Source)
+	at org.eclipse.osgi.util.ManifestElement.parseBundleManifest(ManifestElement.java:516)
+	at org.eclipse.osgi.framework.util.Headers.parseManifest(Headers.java:257)
+	at org.eclipse.osgi.internal.baseadaptor.AdaptorUtil.loadManifestFrom(AdaptorUtil.java:191)
+	at org.eclipse.core.runtime.internal.adaptor.EclipseStorageHook.getGeneratedManifest0(EclipseStorageHook.java:410)
+	at org.eclipse.core.runtime.internal.adaptor.EclipseStorageHook.getGeneratedManifest(EclipseStorageHook.java:397)
+	at org.eclipse.core.runtime.internal.adaptor.EclipseStorageHook.createCachedManifest(EclipseStorageHook.java:392)
+	at org.eclipse.core.runtime.internal.adaptor.CachedManifest.getManifest(CachedManifest.java:42)
+	at org.eclipse.core.runtime.internal.adaptor.CachedManifest.get(CachedManifest.java:142)
+	at org.eclipse.core.runtime.internal.adaptor.CachedManifest.get(CachedManifest.java:1)
+	at org.eclipse.osgi.framework.internal.core.ManifestLocalization.lookupResourceBundle(ManifestLocalization.java:104)
+	at org.eclipse.osgi.framework.internal.core.ManifestLocalization.getResourceBundle(ManifestLocalization.java:91)
+	at org.eclipse.osgi.framework.internal.core.ManifestLocalization.getHeaders(ManifestLocalization.java:52)
+	at org.eclipse.osgi.framework.internal.core.AbstractBundle.getHeaders(AbstractBundle.java:964)
+	at org.eclipse.osgi.framework.internal.core.AbstractBundle.getHeaders(AbstractBundle.java:911)
+	at org.eclipse.epp.usagedata.internal.gathering.monitors.BundleUsageMonitor.getBundleVersion(BundleUsageMonitor.java:96)
+	at org.eclipse.epp.usagedata.internal.gathering.monitors.BundleUsageMonitor.getBundleVersion(BundleUsageMonitor.java:92)
+	at org.eclipse.epp.usagedata.internal.gathering.monitors.BundleUsageMonitor$1.bundleChanged(BundleUsageMonitor.java:52)
+	at org.eclipse.osgi.framework.internal.core.BundleContextImpl.dispatchEvent(BundleContextImpl.java:847)
+	at org.eclipse.osgi.framework.eventmgr.EventManager.dispatchEvent(EventManager.java:230)
+	at org.eclipse.osgi.framework.eventmgr.EventManager$EventThread.run(EventManager.java:340)
+!SESSION 2026-03-12 23:35:17.626 -----------------------------------------------
+eclipse.buildId=M20120208-0800
+java.version=1.6.0_23
+java.vendor=Sun Microsystems Inc.
+BootLoader constants: OS=win32, ARCH=x86, WS=win32, NL=en_GB
+Framework arguments:  -product org.eclipse.epp.package.cpp.product -perspective com.altera.sbtgui.ui.cPerspective
+Command-line arguments:  -os win32 -ws win32 -arch x86 -product org.eclipse.epp.package.cpp.product -perspective com.altera.sbtgui.ui.cPerspective
+
+!ENTRY org.eclipse.ui 4 4 2026-03-12 23:35:22.280
+!MESSAGE Could not create view: 'org.eclipse.ui.internal.introview'.
+
+!ENTRY org.eclipse.ui 4 0 2026-03-12 23:35:23.357
+!MESSAGE Problems occurred restoring workbench.
+!SUBENTRY 1 unknown 0 0 2026-03-12 23:35:23.357
+!MESSAGE OK
+!SUBENTRY 1 unknown 0 0 2026-03-12 23:35:23.357
+!MESSAGE OK
+!SUBENTRY 1 unknown 0 0 2026-03-12 23:35:23.357
+!MESSAGE OK
+!SUBENTRY 1 unknown 0 0 2026-03-12 23:35:23.357
+!MESSAGE OK
+!SUBENTRY 1 org.eclipse.ui 4 0 2026-03-12 23:35:23.357
+!MESSAGE Unable to restore perspective: Workspace - Nios II.
+!SUBENTRY 2 org.eclipse.ui 0 0 2026-03-12 23:35:23.357
+!MESSAGE Problems occurred restoring perspective.
+!SUBENTRY 3 org.eclipse.ui 0 0 2026-03-12 23:35:23.357
+!MESSAGE 
+!SUBENTRY 2 unknown 0 0 2026-03-12 23:35:23.357
+!MESSAGE OK
+!SUBENTRY 2 unknown 0 0 2026-03-12 23:35:23.357
+!MESSAGE OK
+!SUBENTRY 2 unknown 0 0 2026-03-12 23:35:23.357
+!MESSAGE OK
+!SUBENTRY 2 unknown 0 0 2026-03-12 23:35:23.357
+!MESSAGE OK
+!SUBENTRY 2 unknown 0 0 2026-03-12 23:35:23.357
+!MESSAGE OK
+!SUBENTRY 2 unknown 0 0 2026-03-12 23:35:23.357
+!MESSAGE OK
+!SUBENTRY 2 unknown 0 0 2026-03-12 23:35:23.357
+!MESSAGE OK
+!SUBENTRY 2 unknown 0 0 2026-03-12 23:35:23.357
+!MESSAGE OK
+!SUBENTRY 2 org.eclipse.ui 4 0 2026-03-12 23:35:23.357
+!MESSAGE Could not find view: org.eclipse.ui.internal.introview
+!SUBENTRY 1 unknown 0 0 2026-03-12 23:35:23.357
+!MESSAGE OK
+
+!ENTRY com.altera.sbtgui.launch 4 0 2026-03-13 00:04:15.851
+!MESSAGE Unable to validate connection settings.
+!STACK 0
+java.lang.Exception
+	at com.altera.embeddedsw.flash.model.internal.SystemConsoleConnectionModel.validateConnectionSettings(SystemConsoleConnectionModel.java:555)
+	at com.altera.sbtgui.launch.hardware.AbstractNios2CLaunchDelegate.launch(AbstractNios2CLaunchDelegate.java:115)
+	at com.altera.sbtgui.launch.hardware.Nios2HardwareLaunchDelegate.launch(Nios2HardwareLaunchDelegate.java:98)
+	at org.eclipse.debug.internal.core.LaunchConfiguration.launch(LaunchConfiguration.java:854)
+	at org.eclipse.debug.internal.core.LaunchConfiguration.launch(LaunchConfiguration.java:703)
+	at org.eclipse.debug.internal.ui.DebugUIPlugin.buildAndLaunch(DebugUIPlugin.java:937)
+	at org.eclipse.debug.internal.ui.DebugUIPlugin$8.run(DebugUIPlugin.java:1141)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:54)
+
+!ENTRY com.altera.sbtgui.launch 4 0 2026-03-13 00:04:15.851
+!MESSAGE Unable to validate connection settings.
+!STACK 0
+java.lang.Exception
+	at com.altera.embeddedsw.flash.model.internal.SystemConsoleConnectionModel.validateConnectionSettings(SystemConsoleConnectionModel.java:555)
+	at com.altera.sbtgui.launch.hardware.AbstractNios2CLaunchDelegate.launch(AbstractNios2CLaunchDelegate.java:115)
+	at com.altera.sbtgui.launch.hardware.Nios2HardwareLaunchDelegate.launch(Nios2HardwareLaunchDelegate.java:98)
+	at org.eclipse.debug.internal.core.LaunchConfiguration.launch(LaunchConfiguration.java:854)
+	at org.eclipse.debug.internal.core.LaunchConfiguration.launch(LaunchConfiguration.java:703)
+	at org.eclipse.debug.internal.ui.DebugUIPlugin.buildAndLaunch(DebugUIPlugin.java:937)
+	at org.eclipse.debug.internal.ui.DebugUIPlugin$8.run(DebugUIPlugin.java:1141)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:54)
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 00:04:36.082
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 00:04:38.029
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage1/stage1.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 00:04:51.057
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=1 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 00:04:52.875
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=1 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage2/stage2.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 00:05:06.385
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=2 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 00:05:08.221
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=2 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage3/stage3.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 00:05:19.762
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=3 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 00:05:21.601
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=3 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage4/stage4.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 00:05:35.349
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=4 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 00:05:37.191
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=4 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage5/stage5.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 00:05:50.151
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=5 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 00:05:52.011
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=5 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage6/stage6.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 00:21:34.307
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 00:21:36.172
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage1/stage1.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 00:22:35.957
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=1 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 00:22:37.793
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=1 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage2/stage2.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 00:22:48.034
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=2 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 00:22:49.861
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=2 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage3/stage3.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 00:22:59.970
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=3 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 00:23:01.802
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=3 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage4/stage4.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 00:23:12.304
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=4 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 00:23:14.144
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=4 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage5/stage5.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 00:23:24.283
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=5 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 00:23:26.135
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=5 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage6/stage6.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 00:37:52.536
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=4 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 00:37:54.526
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=4 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage5/stage5.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 00:38:54.193
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=4 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 00:38:56.056
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=4 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage5/stage5.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 00:52:03.517
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 00:52:05.363
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage1/stage1.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 00:53:06.171
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=1 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 00:53:07.616
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=1 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 00:53:08.147
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=1 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage2/stage2.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 00:53:09.774
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=1 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage2/stage2.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 00:53:22.564
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=2 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 00:53:24.400
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=2 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage3/stage3.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 00:54:00.462
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=3 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 00:54:02.304
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=3 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage4/stage4.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 00:54:12.540
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=4 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 00:54:14.401
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=4 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage5/stage5.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 00:54:24.354
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=5 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 00:54:26.295
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=5 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage6/stage6.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 01:09:25.033
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 4 0 2026-03-13 01:09:26.835
+!MESSAGE Failed Executing: [nios2-download, '--cable=USB-Blaster on localhost [USB-0]', --device=1, --instance=0, --stop, --accept-bad-sysid, --sidp=0x8021108] return code: 8
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 01:09:26.855
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage1/stage1.elf]
+
+!ENTRY com.altera.sbtgui.launch 4 0 2026-03-13 01:09:28.905
+!MESSAGE Failed Executing: [nios2-download, '--cable=USB-Blaster on localhost [USB-0]', --device=1, --instance=0, --go, --accept-bad-sysid, --sidp=0x8021108, /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage1/stage1.elf] return code: 8
+
+!ENTRY com.altera.sbtgui.launch 4 0 2026-03-13 01:09:28.906
+!MESSAGE Downloading ELF Process failed
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 01:09:38.362
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 01:09:40.224
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage1/stage1.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 01:09:52.420
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=1 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 01:09:54.254
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=1 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage2/stage2.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 01:10:06.179
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=2 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 01:10:08.030
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=2 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage3/stage3.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 01:10:19.996
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=3 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 01:10:21.815
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=3 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage4/stage4.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 01:10:33.493
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=4 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 01:10:35.328
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=4 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage5/stage5.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 01:11:14.192
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=4 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 01:11:16.030
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=4 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage5/stage5.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 01:11:28.736
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=5 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 01:11:30.566
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=5 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage6/stage6.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 01:29:25.810
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 01:29:27.706
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage1/stage1.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 01:29:39.691
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=1 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 01:29:41.517
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=1 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage2/stage2.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 01:30:07.832
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=1 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 01:30:09.692
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=1 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage2/stage2.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 01:30:22.208
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=2 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 01:30:24.056
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=2 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage3/stage3.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 01:30:36.856
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=3 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 01:30:38.692
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=3 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage4/stage4.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 01:31:19.842
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=4 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 01:31:21.667
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=4 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage5/stage5.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 01:31:34.174
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=5 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 01:31:36.028
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=5 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage6/stage6.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 01:53:28.997
+!MESSAGE Terminated Launch with connection: 10USB-Blaster on localhost [USB-0]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 01:53:29.401
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 01:53:31.303
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage1/stage1.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 01:53:52.073
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=1 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 01:53:53.945
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=1 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage2/stage2.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 01:54:25.736
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=2 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 01:54:27.586
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=2 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage3/stage3.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 01:54:40.939
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=3 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 01:54:42.806
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=3 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage4/stage4.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 01:55:00.981
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=4 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 01:55:02.814
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=4 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage5/stage5.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 01:55:19.704
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=5 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 01:55:21.544
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=5 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage6/stage6.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 01:56:36.792
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 01:56:38.722
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage1/stage1.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 01:56:44.504
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=1 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 01:56:46.373
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=1 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage2/stage2.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 01:56:51.113
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=2 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 01:56:52.975
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=2 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage3/stage3.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 01:56:58.534
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=3 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 01:57:00.392
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=3 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage4/stage4.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 01:57:05.621
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=4 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 01:57:07.465
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=4 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage5/stage5.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 01:57:12.715
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=5 --stop --accept-bad-sysid --sidp=0x8021108]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-03-13 01:57:14.611
+!MESSAGE Executing: [C:/altera/13.1/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=5 --go --accept-bad-sysid --sidp=0x8021108 /cygdrive/d/Projects/Sem5/CO503/test/P4L1/P4L1/Software/stage6/stage6.elf]

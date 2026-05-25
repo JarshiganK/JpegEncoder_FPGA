@@ -1,0 +1,64 @@
+#ifndef HW_MAP_H
+#define HW_MAP_H
+
+#include "system.h"
+
+/* --------- ACTIVE LEDs (one per stage) --------- */
+#if defined(LED_S1_ACTIVE_BASE)
+#define STAGE1_ACTIVE_PIO_BASE LED_S1_ACTIVE_BASE
+#elif defined(PIO_S1_ACTIVE_BASE)
+#define STAGE1_ACTIVE_PIO_BASE PIO_S1_ACTIVE_BASE
+#else
+#define STAGE1_ACTIVE_PIO_BASE 0
+#endif
+
+#if defined(LED_S2_ACTIVE_BASE)
+#define STAGE2_ACTIVE_PIO_BASE LED_S2_ACTIVE_BASE
+#elif defined(PIO_S2_ACTIVE_BASE)
+#define STAGE2_ACTIVE_PIO_BASE PIO_S2_ACTIVE_BASE
+#else
+#define STAGE2_ACTIVE_PIO_BASE 0
+#endif
+
+#if defined(LED_S3_ACTIVE_BASE)
+#define STAGE3_ACTIVE_PIO_BASE LED_S3_ACTIVE_BASE
+#elif defined(PIO_S3_ACTIVE_BASE)
+#define STAGE3_ACTIVE_PIO_BASE PIO_S3_ACTIVE_BASE
+#else
+#define STAGE3_ACTIVE_PIO_BASE 0
+#endif
+
+#if defined(LED_S4_ACTIVE_BASE)
+#define STAGE4_ACTIVE_PIO_BASE LED_S4_ACTIVE_BASE
+#elif defined(PIO_S4_ACTIVE_BASE)
+#define STAGE4_ACTIVE_PIO_BASE PIO_S4_ACTIVE_BASE
+#else
+#define STAGE4_ACTIVE_PIO_BASE 0
+#endif
+
+#if defined(LED_S5_ACTIVE_BASE)
+#define STAGE5_ACTIVE_PIO_BASE LED_S5_ACTIVE_BASE
+#elif defined(PIO_S5_ACTIVE_BASE)
+#define STAGE5_ACTIVE_PIO_BASE PIO_S5_ACTIVE_BASE
+#else
+#define STAGE5_ACTIVE_PIO_BASE 0
+#endif
+
+#if defined(LED_S6_ACTIVE_BASE)
+#define STAGE6_ACTIVE_PIO_BASE LED_S6_ACTIVE_BASE
+#elif defined(PIO_S6_ACTIVE_BASE)
+#define STAGE6_ACTIVE_PIO_BASE PIO_S6_ACTIVE_BASE
+#else
+#define STAGE6_ACTIVE_PIO_BASE 0
+#endif
+
+/* --------- SHIFT LED (single global pulse LED) --------- */
+#if defined(LED_SHIFT_PULSE_BASE)
+#define SHIFT_PIO_BASE LED_SHIFT_PULSE_BASE
+#elif defined(PIO_SHIFT_PULSE_BASE)
+#define SHIFT_PIO_BASE PIO_SHIFT_PULSE_BASE
+#else
+#define SHIFT_PIO_BASE 0
+#endif
+
+#endif /* HW_MAP_H */

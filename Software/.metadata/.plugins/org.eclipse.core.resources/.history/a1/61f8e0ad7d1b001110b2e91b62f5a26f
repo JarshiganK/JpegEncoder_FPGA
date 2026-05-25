@@ -1,0 +1,37 @@
+#ifndef SDRAM_LAYOUT_H
+#define SDRAM_LAYOUT_H
+
+#include <stdint.h>
+
+/*
+ * SDRAM layout used by this lab code.
+ *
+ * SDRAM_BASE  : comes from system.h (SDRAM_CONTROLLER_BASE)
+ *
+ * 0x0000_0000 + 0x0000  -> header (one cache line / page)
+ * 0x0000_0000 + 0x1000  -> RAW RGB data (packed RGBRGB..., 3 bytes per pixel)
+ * 0x0000_0000 + 0x0100_0000 -> JPEG output buffer (bytes)
+ *
+ * PC loads the header + RAW into SDRAM (System Console script),
+ * then Stage1 reads it and starts the pipeline.
+ */
+
+#define SDRAM_HDR_OFFSET      0x00000000u
+#define SDRAM_RAW_OFFSET      0x00001000u
+#define SDRAM_JPEG_OFFSET     0x01000000u
+
+#define SDRAM_HDR_MAGIC       0x4A504547u /* 'JPEG' */
+
+typedef struct __attribute__((packed)) {
+	uint32_t magic; /* must be SDRAM_HDR_MAGIC */
+	uint32_t width; /* pixels */
+	uint32_t height; /* pixels */
+	uint32_t format; /* only 444 supported in this template (set to 0) */
+	uint32_t quality; /* 1..100 */
+	uint32_t raw_bytes; /* width*height*3 */
+
+	uint32_t jpeg_bytes; /* written by Stage6 */
+	char out_name[32]; /* null-terminated file name, e.g. "out.jpg" */
+} sdram_jpeg_header_t;
+
+#endif /* SDRAM_LAYOUT_H */

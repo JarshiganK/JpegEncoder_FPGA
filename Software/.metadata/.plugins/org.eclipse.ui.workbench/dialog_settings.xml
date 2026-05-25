@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="FileSystemImportWizard">
+		<item value="false" key="WizardFileSystemResourceImportPage1.STORE_OVERWRITE_EXISTING_RESOURCES_ID"/>
+		<item value="false" key="WizardFileSystemResourceImportPage1.STORE_CREATE_CONTAINER_STRUCTURE_ID"/>
+		<list key="WizardFileSystemResourceImportPage1.STORE_SOURCE_NAMES_ID">
+			<item value="C:\Users\pkjar\Downloads\jpeg_update\stage6\src"/>
+			<item value="C:\Users\pkjar\Downloads\jpeg_update\stage5\src"/>
+			<item value="C:\Users\pkjar\Downloads\jpeg_update\stage4\src"/>
+			<item value="C:\Users\pkjar\Downloads\jpeg_update\stage3\src"/>
+			<item value="C:\Users\pkjar\Downloads\jpeg_update\stage2\src"/>
+		</list>
+	</section>
+	<section name="ZipFileImportWizard">
+		<item value="false" key="WizardZipFileResourceImportPage1.STORE_OVERWRITE_EXISTING_RESOURCES_ID"/>
+		<list key="WizardZipFileResourceImportPage1.STORE_SOURCE_NAMES_ID">
+			<item value="C:\Users\pkjar\Desktop\New folder\Test2\stage6\src.zip"/>
+			<item value="C:\Users\pkjar\Desktop\New folder\Test2\stage5\src.zip"/>
+			<item value="C:\Users\pkjar\Desktop\New folder\Test2\stage4\src.zip"/>
+			<item value="C:\Users\pkjar\Desktop\New folder\Test2\stage3\src.zip"/>
+			<item value="C:\Users\pkjar\Desktop\New folder\Test2\stage2\src.zip"/>
+		</list>
+	</section>
+	<section name="ImportExportAction">
+		<item value="org.eclipse.ui.wizards.import.FileSystem" key="ImportExportPage.STORE_SELECTED_IMPORT_WIZARD_ID"/>
+		<list key="ImportExportPage.STORE_EXPANDED_IMPORT_CATEGORIES">
+			<item value="org.eclipse.ui.Basic"/>
+		</list>
+	</section>
+</section>
